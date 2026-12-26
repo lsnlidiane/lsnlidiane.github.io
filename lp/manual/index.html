@@ -1,0 +1,2775 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta name="robots" content="noindex">
+
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manual · App Sales PHD</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<style>
+
+/* latin-ext */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("a49.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("a50.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+
+/* latin-ext */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("a49.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("a50.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+
+/* latin-ext */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("a49.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("a50.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+
+/* latin-ext */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("a49.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("a50.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+
+/* latin-ext */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("a49.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("a50.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>/* ============================================================
+   Manual App Sales PHD — Stylesheet
+   Pure HTML+CSS. Mobile/Desktop toggle + dark mode via :checked
+   ============================================================ */
+
+/* ----------------------- Reset & base ----------------------- */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { overflow-x: hidden; max-width: 100vw; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-feature-settings: 'cv02','cv03','cv04','cv11';
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.55;
+  color: var(--ink);
+  background: var(--bg);
+  min-height: 100vh;
+  transition: background-color .3s ease, color .3s ease;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; }
+
+/* Hide control inputs */
+.ctrl { position: absolute; opacity: 0; pointer-events: none; }
+
+/* ----------------------- Design tokens ---------------------- */
+:root {
+  --primary: #00B2AE;
+  --primary-600: #009A96;
+  --primary-100: #DEF7F6;
+  --primary-50: #F0FBFA;
+
+  --ink: #101820;
+  --ink-2: #2A3340;
+  --muted: #5A6573;
+  --muted-2: #8A95A3;
+  --line: #E5E8EC;
+  --line-2: #EEF1F4;
+  --bg: #FAFBFC;
+  --surface: #FFFFFF;
+  --surface-2: #F4F6F8;
+
+  --info: #2A6FDB;
+  --info-bg: #EAF2FE;
+  --warn: #D97706;
+  --warn-bg: #FEF3E1;
+  --tip:  #00B2AE;
+  --tip-bg: #DEF7F6;
+  --danger: #DC2626;
+  --danger-bg: #FEE7E7;
+
+  --shadow-sm: 0 1px 2px rgba(16, 24, 32, .04), 0 1px 1px rgba(16, 24, 32, .03);
+  --shadow-md: 0 8px 24px -8px rgba(16, 24, 32, .12), 0 2px 6px rgba(16, 24, 32, .04);
+  --shadow-lg: 0 24px 60px -20px rgba(16, 24, 32, .18), 0 8px 16px -8px rgba(16, 24, 32, .08);
+
+  --radius-sm: 8px;
+  --radius:    14px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+
+  --container: 960px;
+  --container-wide: 1100px;
+  --section-pad: 24px;
+}
+
+/* ----------------------- Dark mode -------------------------- */
+/* Tokens declared on body so they cascade to body's own bg/color */
+body:has(#theme:checked) {
+  --ink: #E9ECF1;
+  --ink-2: #C5CCD6;
+  --muted: #98A2B0;
+  --muted-2: #6E7886;
+  --line: #232A33;
+  --line-2: #1A2028;
+  --bg: #0E1116;
+  --surface: #161B22;
+  --surface-2: #1A2028;
+  --primary-100: #0F3331;
+  --primary-50: #0C2725;
+  --info-bg: #14233A;
+  --warn-bg: #2E2210;
+  --tip-bg:  #0F3331;
+  --danger-bg: #2E1414;
+  --shadow-sm: 0 1px 2px rgba(0,0,0,.4);
+  --shadow-md: 0 8px 24px -8px rgba(0,0,0,.5);
+  --shadow-lg: 0 24px 60px -20px rgba(0,0,0,.55);
+}
+
+/* ----------------------- Device toggle ---------------------- */
+/* Default: mobile shown */
+.desktop-only { display: none; }
+.mobile-only  { display: block; }
+
+#device-desktop:checked ~ * .desktop-only,
+body:has(#device-desktop:checked) .desktop-only { display: block; }
+#device-desktop:checked ~ * .mobile-only,
+body:has(#device-desktop:checked) .mobile-only { display: none; }
+
+/* For inline elements that need to toggle inline */
+.desktop-only.inline { display: none; }
+.mobile-only.inline  { display: inline; }
+body:has(#device-desktop:checked) .desktop-only.inline { display: inline; }
+body:has(#device-desktop:checked) .mobile-only.inline { display: none; }
+
+/* ----------------------- Top bar ---------------------------- */
+.topbar {
+  position: sticky;
+  top: 0; left: 0; right: 0;
+  z-index: 50;
+  background: color-mix(in oklab, var(--surface) 86%, transparent);
+  backdrop-filter: saturate(180%) blur(14px);
+  -webkit-backdrop-filter: saturate(180%) blur(14px);
+  border-bottom: 1px solid var(--line);
+  transition: background-color .3s ease, border-color .3s ease;
+}
+.topbar-inner {
+  max-width: var(--container-wide);
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex; align-items: center; gap: 14px;
+}
+.topbar .brand {
+  display: flex; align-items: center; gap: 10px;
+  font-weight: 700;
+  color: var(--ink);
+  font-size: 14px;
+  letter-spacing: -.01em;
+}
+.topbar .brand img { height: 22px; width: auto; }
+.topbar .brand small {
+  display: block;
+  font-weight: 500;
+  font-size: 11px;
+  color: var(--muted);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.topbar .spacer { flex: 1; }
+
+/* Device segmented toggle */
+.device-toggle {
+  display: inline-flex;
+  background: var(--surface-2);
+  border-radius: 999px;
+  padding: 4px;
+  border: 1px solid var(--line);
+  position: relative;
+}
+.device-toggle label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all .25s ease;
+  user-select: none;
+  white-space: nowrap;
+}
+.device-toggle label svg {
+  width: 14px; height: 14px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2;
+}
+#device-mobile:checked ~ * .device-toggle label[for="device-mobile"],
+body:has(#device-mobile:checked) .device-toggle label[for="device-mobile"] {
+  background: var(--surface);
+  color: var(--primary);
+  box-shadow: var(--shadow-sm);
+}
+#device-desktop:checked ~ * .device-toggle label[for="device-desktop"],
+body:has(#device-desktop:checked) .device-toggle label[for="device-desktop"] {
+  background: var(--surface);
+  color: var(--primary);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Theme toggle */
+.theme-toggle {
+  width: 38px; height: 38px;
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 999px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  cursor: pointer;
+  color: var(--ink);
+  transition: all .25s ease;
+}
+.theme-toggle:hover { background: var(--primary-100); color: var(--primary); }
+.theme-toggle .sun { display: none; }
+.theme-toggle .moon { display: block; }
+body:has(#theme:checked) .theme-toggle .sun { display: block; }
+body:has(#theme:checked) .theme-toggle .moon { display: none; }
+.theme-toggle svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2; }
+
+/* ----------------------- Layout ----------------------------- */
+.container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.container-wide {
+  max-width: var(--container-wide);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ----------------------- Sections (chapters) bg alternation - */
+/* Subtle distinction between consecutive chapters */
+.chapter { background: var(--bg); transition: background-color .3s ease; }
+.chapter:nth-of-type(even) { background: var(--surface-2); }
+.chapter:nth-of-type(even) .steps li,
+.chapter:nth-of-type(even) .info-card,
+.chapter:nth-of-type(even) .kpi,
+.chapter:nth-of-type(even) .status-mini { background: var(--surface); }
+
+/* ----------------------- Hero ------------------------------- */
+.hero {
+  padding: 56px 20px 32px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(60% 80% at 50% 0%, var(--primary-50), transparent 70%),
+    radial-gradient(40% 60% at 80% 20%, var(--primary-100), transparent 60%);
+  z-index: -1;
+  opacity: .8;
+}
+.hero .eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--primary);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 22px;
+}
+.hero .eyebrow::before {
+  content: '';
+  width: 6px; height: 6px;
+  border-radius: 999px;
+  background: var(--primary);
+  box-shadow: 0 0 0 4px var(--primary-100);
+  animation: pulse 2.4s infinite;
+}
+@keyframes pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50%      { transform: scale(1.25); opacity: .6; }
+}
+.hero h1 {
+  font-size: clamp(36px, 7vw, 56px);
+  font-weight: 800;
+  letter-spacing: -.025em;
+  line-height: 1.05;
+  color: var(--ink);
+  margin: 0 auto;
+  max-width: 720px;
+  text-wrap: balance;
+}
+.hero h1 span { color: var(--primary); }
+.hero p.lead {
+  margin: 18px auto 0;
+  max-width: 540px;
+  font-size: 17px;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+.hero .hero-meta {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  justify-content: center;
+  margin-top: 28px;
+}
+.hero .hero-meta .chip {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 7px 12px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--muted);
+}
+.hero .hero-meta .chip strong { color: var(--ink); font-weight: 700; }
+
+/* Hero device showcase */
+.hero-showcase {
+  margin: 36px auto 0;
+  max-width: 560px;
+  position: relative;
+  height: 360px;
+}
+.hero-showcase .phone-frame {
+  position: absolute;
+  left: 50%; top: 0;
+  transform: translateX(-50%) rotate(-3deg);
+  width: 240px;
+  filter: drop-shadow(0 30px 50px rgba(0, 178, 174, .18));
+  animation: float 6s ease-in-out infinite;
+}
+@keyframes float {
+  0%, 100% { transform: translateX(-50%) rotate(-3deg) translateY(0); }
+  50%      { transform: translateX(-50%) rotate(-3deg) translateY(-10px); }
+}
+.hero-showcase .phone-frame img { width: 100%; }
+
+/* ----------------------- Buttons & links -------------------- */
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 700;
+  font-size: 14px;
+  border: 1px solid var(--primary);
+  cursor: pointer;
+  transition: all .2s ease;
+  white-space: nowrap;
+}
+.btn:hover { background: var(--primary-600); border-color: var(--primary-600); transform: translateY(-1px); box-shadow: var(--shadow-md); }
+.btn-ghost {
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+.btn-ghost:hover { background: var(--surface-2); border-color: var(--line); color: var(--ink); transform: translateY(-1px); }
+
+/* ----------------------- Sumário ---------------------------- */
+.toc {
+  margin: 32px auto 16px;
+  padding: 0 20px;
+}
+.toc-grid {
+  max-width: var(--container);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+@media (min-width: 600px) {
+  .toc-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 920px) {
+  .toc-grid { grid-template-columns: repeat(3, 1fr); }
+}
+.toc-card {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto auto;
+  column-gap: 14px;
+  row-gap: 8px;
+  padding: 22px 22px 20px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  transition: all .25s ease;
+  position: relative;
+  overflow: hidden;
+}
+.toc-card .num { grid-column: 1; grid-row: 1; align-self: center; }
+.toc-card h3 { grid-column: 2; grid-row: 1; align-self: center; }
+.toc-card p { grid-column: 1 / -1; grid-row: 2; }
+.toc-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--primary);
+  box-shadow: var(--shadow-md);
+}
+.toc-card .num {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 36px; height: 36px;
+  border-radius: 10px;
+  background: var(--primary-100);
+  color: var(--primary);
+  font-weight: 800;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.toc-card h3 {
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -.01em;
+  color: var(--ink);
+}
+.toc-card p {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+/* ----------------------- Sections --------------------------- */
+.chapter {
+  padding: 36px 0 28px;
+  scroll-margin-top: 80px;
+}
+.chapter + .chapter { border-top: 1px solid var(--line-2); }
+.chapter-head {
+  max-width: var(--container);
+  margin: 0 auto 24px;
+  padding: 0 20px;
+}
+.chapter-head h2 {
+  font-size: clamp(28px, 4.8vw, 44px);
+  font-weight: 800;
+  letter-spacing: -.025em;
+  line-height: 1.1;
+  color: var(--ink);
+  text-wrap: balance;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.chapter-head h2 .ch-num-inline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--primary-100);
+  color: var(--primary);
+  border-radius: 16px;
+  padding: 0.16em 0.42em;
+  font-size: 0.95em;
+  font-weight: 800;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -.02em;
+  flex-shrink: 0;
+  min-width: 1.6em;
+}
+.chapter-head p.intro {
+  margin-top: 12px;
+  font-size: 16.5px;
+  color: var(--muted);
+  max-width: 100%;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.section {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 var(--section-pad) 30px;
+}
+.section + .section {
+  border-top: 1px solid var(--line-2);
+  padding-top: 28px;
+}
+.section .section-inner { width: 100%; }
+.section h3 {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -.015em;
+  color: var(--ink);
+  margin: 0 0 12px;
+  display: flex; align-items: center; gap: 9px;
+}
+.section h3 .h-num {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--primary);
+  letter-spacing: .04em;
+  font-variant-numeric: tabular-nums;
+  align-self: center;
+}
+.section h3 .h-ico {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px; height: 30px;
+  flex-shrink: 0;
+  border-radius: 9px;
+  background: var(--primary-100);
+  color: var(--primary);
+}
+.section h3 .h-ico svg {
+  width: 17px; height: 17px;
+  stroke: currentColor; fill: none;
+  stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+}
+.section h4 {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 18px 0 8px;
+}
+.section p {
+  color: var(--ink-2);
+  font-size: 15.5px;
+  line-height: 1.65;
+  margin-bottom: 12px;
+  text-wrap: pretty;
+}
+.section p + p { margin-top: 8px; }
+.section strong { color: var(--ink); font-weight: 700; }
+
+/* ----------------------- Step list -------------------------- */
+.steps {
+  list-style: none;
+  counter-reset: step;
+  margin: 16px 0;
+  display: flex; flex-direction: column;
+  gap: 12px;
+}
+.steps li {
+  counter-increment: step;
+  display: grid;
+  grid-template-columns: 36px 1fr;
+  gap: 14px;
+  padding: 16px 18px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  transition: all .2s ease;
+}
+.steps li:hover {
+  border-color: var(--primary);
+  transform: translateX(2px);
+}
+.steps li::before {
+  content: counter(step);
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 28px; height: 28px;
+  border-radius: 8px;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 800;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.steps li p { margin: 0; font-size: 14.5px; line-height: 1.55; }
+.steps li p strong { color: var(--primary); }
+
+/* Bullet list */
+.bullets {
+  list-style: none;
+  margin: 8px 0 14px;
+  display: flex; flex-direction: column; gap: 6px;
+}
+.bullets li {
+  position: relative;
+  padding-left: 18px;
+  font-size: 15px;
+  color: var(--ink-2);
+  line-height: 1.55;
+}
+.bullets li::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 11px;
+  width: 6px; height: 6px;
+  border-radius: 999px;
+  background: var(--primary);
+}
+.bullets li strong { color: var(--ink); }
+
+/* ----------------------- Callouts --------------------------- */
+.callout {
+  display: grid;
+  grid-template-columns: 36px 1fr;
+  gap: 14px;
+  padding: 16px 18px;
+  border-radius: var(--radius);
+  margin: 18px 0;
+  border: 1px solid;
+  position: relative;
+  animation: fade-up .5s ease both;
+}
+.callout .ico {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 28px; height: 28px;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+.callout .ico svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 2.2; }
+.callout p { margin: 0; font-size: 14.5px; line-height: 1.55; color: var(--ink-2); }
+.callout .label {
+  display: block;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.callout.info     { background: var(--info-bg);   border-color: color-mix(in oklab, var(--info) 18%, transparent); }
+.callout.info .ico, .callout.info .label { color: var(--info); }
+.callout.info .ico { background: color-mix(in oklab, var(--info) 14%, transparent); }
+
+.callout.tip      { background: var(--tip-bg);    border-color: color-mix(in oklab, var(--tip) 18%, transparent); }
+.callout.tip .ico, .callout.tip .label { color: var(--tip); }
+.callout.tip .ico { background: color-mix(in oklab, var(--tip) 14%, transparent); }
+
+.callout.warn     { background: var(--warn-bg);   border-color: color-mix(in oklab, var(--warn) 18%, transparent); }
+.callout.warn .ico, .callout.warn .label { color: var(--warn); }
+.callout.warn .ico { background: color-mix(in oklab, var(--warn) 14%, transparent); }
+
+.callout.danger   { background: var(--danger-bg); border-color: color-mix(in oklab, var(--danger) 18%, transparent); }
+.callout.danger .ico, .callout.danger .label { color: var(--danger); }
+.callout.danger .ico { background: color-mix(in oklab, var(--danger) 14%, transparent); }
+
+/* ----------------------- Device mockup ---------------------- */
+.showcase {
+  margin: 24px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  align-items: stretch;
+}
+.showcase > * { width: 100%; min-width: 0; }
+.showcase .device {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+.showcase .content-side {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+.showcase.row.reverse .device, .showcase.reverse .device { order: 2; }
+.showcase.row.reverse .content-side, .showcase.reverse .content-side { order: 1; }
+
+/* MOBILE (real phones, <760px): every section is text-first, phone LAST,
+   so two screens never appear back-to-back between consecutive topics. */
+@media (max-width: 759px) {
+  body:has(#device-mobile:checked) .showcase.row .device,
+  body:has(#device-mobile:checked) .showcase.row.reverse .device { order: 2; }
+  body:has(#device-mobile:checked) .showcase.row .content-side,
+  body:has(#device-mobile:checked) .showcase.row.reverse .content-side { order: 1; }
+}
+
+/* MOBILE VIEW + tablet+: phone on side, text beside it (lateral layout) */
+@media (min-width: 760px) {
+  body:has(#device-mobile:checked) .showcase.row {
+    display: grid;
+    grid-template-columns: 262px minmax(0, 1fr);
+    gap: 30px;
+    align-items: start;
+  }
+  body:has(#device-mobile:checked) .showcase.row.reverse {
+    grid-template-columns: minmax(0, 1fr) 262px;
+  }
+  body:has(#device-mobile:checked) .showcase.row .device { order: 0; align-self: start; }
+  body:has(#device-mobile:checked) .showcase.row.reverse .device { order: 2; }
+  body:has(#device-mobile:checked) .showcase.row .content-side,
+  body:has(#device-mobile:checked) .showcase.row.reverse .content-side {
+    align-items: stretch;
+    text-align: left;
+    max-width: 100%;
+  }
+  body:has(#device-mobile:checked) .showcase.row .content-side > p,
+  body:has(#device-mobile:checked) .showcase.row .content-side > h4,
+  body:has(#device-mobile:checked) .showcase.row.reverse .content-side > p,
+  body:has(#device-mobile:checked) .showcase.row.reverse .content-side > h4 {
+    text-align: left;
+    max-width: 100%;
+  }
+}
+
+/* ----------------------- Clickable field reveal list -------- */
+.reveal-hint {
+  display: inline-flex; align-items: center; gap: 7px;
+  font-size: 12.5px; font-weight: 600;
+  color: var(--primary);
+  background: var(--primary-100);
+  padding: 6px 12px;
+  border-radius: 999px;
+  margin: 2px 0 4px;
+}
+.reveal-hint svg { width: 14px; height: 14px; stroke: currentColor; fill: none; stroke-width: 2; }
+.field-list {
+  display: flex; flex-direction: column;
+  gap: 8px;
+  margin: 4px 0 8px;
+  width: 100%;
+}
+.field-reveal {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  overflow: hidden;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+.field-reveal[open] {
+  border-color: var(--primary);
+  box-shadow: var(--shadow-sm);
+}
+.field-reveal summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 12px 14px;
+  display: flex; align-items: center; gap: 10px;
+  font-weight: 700; font-size: 14.5px;
+  color: var(--ink);
+  user-select: none;
+}
+.field-reveal summary::-webkit-details-marker { display: none; }
+.field-reveal summary .fr-name { display: inline-flex; align-items: center; gap: 7px; }
+.field-reveal summary .fr-req { color: var(--danger); font-weight: 800; }
+.field-reveal summary .fr-toggle {
+  margin-left: auto;
+  width: 24px; height: 24px;
+  flex-shrink: 0;
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 7px;
+  background: var(--primary-100);
+  color: var(--primary);
+  transition: transform .25s ease;
+}
+.field-reveal summary .fr-toggle svg { width: 14px; height: 14px; stroke: currentColor; fill: none; stroke-width: 2.4; }
+.field-reveal[open] summary .fr-toggle { transform: rotate(45deg); }
+.field-reveal .fr-body {
+  padding: 0 14px 13px;
+  font-size: 13.5px;
+  color: var(--muted);
+  line-height: 1.55;
+}
+.field-reveal .fr-body strong { color: var(--ink-2); }
+
+/* Text-center modifier: only takes effect in DESKTOP view (stacked) */
+body:has(#device-desktop:checked) .showcase.text-center .content-side { align-items: center; }
+body:has(#device-desktop:checked) .showcase.text-center .content-side > p,
+body:has(#device-desktop:checked) .showcase.text-center .content-side > h4 {
+  text-align: center;
+  max-width: 640px;
+}
+body:has(#device-desktop:checked) .showcase.text-center .content-side > .bullets,
+body:has(#device-desktop:checked) .showcase.text-center .content-side > .steps,
+body:has(#device-desktop:checked) .showcase.text-center .content-side > .callout,
+body:has(#device-desktop:checked) .showcase.text-center .content-side > .info-grid,
+body:has(#device-desktop:checked) .showcase.text-center .content-side > .status-grid,
+body:has(#device-desktop:checked) .showcase.text-center .content-side > .fields,
+body:has(#device-desktop:checked) .showcase.text-center .content-side > .kpi-row,
+body:has(#device-desktop:checked) .showcase.text-center .content-side > .tabs {
+  text-align: left;
+  width: 100%;
+  max-width: 720px;
+}
+
+/* Floating animation for phones */
+.phone.floating { animation: float 6s ease-in-out infinite; }
+
+/* Inline icon (official app lucide icons, teal) used inside text/steps */
+.ico-inline {
+  width: 17px; height: 17px;
+  vertical-align: -3px;
+  stroke: var(--primary);
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  margin-right: 6px;
+  flex-shrink: 0;
+}
+
+/* Browser is dominant in desktop view */
+.browser { max-width: 100%; width: 100%; margin: 0 auto; }
+
+/* Desktop view: wider section, screen fills most of the section, aligned TOC */
+body:has(#device-desktop:checked) .section { max-width: var(--container-wide); }
+body:has(#device-desktop:checked) .chapter-head { max-width: var(--container-wide); }
+body:has(#device-desktop:checked) .browser { max-width: 100%; width: 100%; }
+body:has(#device-desktop:checked) .showcase .device { width: 100%; }
+body:has(#device-desktop:checked) .showcase .device > div { width: 100%; }
+body:has(#device-desktop:checked) .toc-grid { max-width: var(--container-wide); }
+body:has(#device-desktop:checked) .showcase .content-side { max-width: 100%; margin: 0; }
+/* Desktop: ALWAYS content (title + description + body) first, screen last.
+   Prevents two consecutive screens between sections. */
+body:has(#device-desktop:checked) .showcase .device { order: 2; }
+body:has(#device-desktop:checked) .showcase .content-side { order: 1; }
+/* Hero title: 2 lines on desktop (forced <br>), 3 lines on mobile (natural wrap) */
+body:has(#device-desktop:checked) .hero-stack {
+  max-width: var(--container-wide);
+}
+body:has(#device-desktop:checked) .hero-stack h1 {
+  max-width: 1100px;
+  font-size: clamp(40px, 4.2vw, 54px);
+  text-wrap: balance;
+}
+/* Hero title line breaks driven ONLY by the device toggle (not window width).
+   MOBILE → breaks after "precisa" and after "rápido" = 3 short lines.
+   DESKTOP → break after "pra" only = 2 lines. */
+.hero-stack h1 .br-m1, .hero-stack h1 .br-m2 { display: inline; }  /* mobile breaks */
+.hero-stack h1 .br-d1 { display: none; }                           /* desktop break */
+body:has(#device-desktop:checked) .hero-stack h1 .br-m1,
+body:has(#device-desktop:checked) .hero-stack h1 .br-m2 { display: none; }
+body:has(#device-desktop:checked) .hero-stack h1 .br-d1 { display: inline; }
+/* Hero screen on desktop: as large as the section screens */
+body:has(#device-desktop:checked) .hero-stack { max-width: var(--container-wide); }
+body:has(#device-desktop:checked) .hero-phone { max-width: var(--container-wide); margin-top: 40px; }
+body:has(#device-desktop:checked) .hero-phone .desktop-only { width: 100%; }
+body:has(#device-desktop:checked) .hero-phone .desktop-only .browser { max-width: 100%; width: 100%; }
+body:has(#device-desktop:checked) .hero-phone::before { inset: -8% 20% -8% 20%; }
+
+/* Phone bezel — fixed dimensions: inner screen 240 × 520 px */
+.phone {
+  position: relative;
+  width: 260px;
+  height: 548px;
+  margin: 0 auto;
+  padding: 14px 10px;
+  background: linear-gradient(160deg, #1A1F26, #0B0D11);
+  border-radius: 40px;
+  box-shadow:
+    inset 0 0 0 1.5px #2A2F36,
+    inset 0 0 0 3px #0B0D11,
+    var(--shadow-lg);
+  flex-shrink: 0;
+}
+.phone::before {
+  /* Dynamic Island */
+  content: '';
+  position: absolute;
+  top: 10px; left: 50%;
+  transform: translateX(-50%);
+  width: 90px; height: 22px;
+  background: #000;
+  border-radius: 999px;
+  z-index: 2;
+}
+.phone::after {
+  /* side button */
+  content: '';
+  position: absolute;
+  top: 110px; left: -2px;
+  width: 3px; height: 60px;
+  background: #2A2F36;
+  border-radius: 2px 0 0 2px;
+}
+.phone .screen {
+  position: relative;
+  width: 240px;
+  height: 520px;
+  border-radius: 28px;
+  overflow: hidden;
+  background: var(--surface-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.phone .screen img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+}
+
+/* Browser bezel */
+.browser {
+  position: relative;
+  max-width: 100%;
+  margin: 0 auto;
+  background: var(--surface);
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+.browser-bar {
+  display: flex; align-items: center; gap: 8px;
+  padding: 11px 14px;
+  background: linear-gradient(180deg, var(--surface-2), color-mix(in oklab, var(--surface-2) 92%, var(--ink) 8%));
+  border-bottom: 1px solid var(--line);
+}
+.browser-bar .dots {
+  display: flex; gap: 6px;
+}
+.browser-bar .dots span {
+  width: 11px; height: 11px;
+  border-radius: 999px;
+  background: var(--line);
+}
+.browser-bar .dots span:nth-child(1) { background: #FF6058; }
+.browser-bar .dots span:nth-child(2) { background: #FFBE2E; }
+.browser-bar .dots span:nth-child(3) { background: #29CB42; }
+.browser-bar .url {
+  flex: 1;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 5px 12px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-2);
+  text-align: center;
+  letter-spacing: -.005em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+/* Browser frame — fixed 16:10 aspect, target image 1024 × 640 (export 2x = 2048 × 1280) */
+.browser .frame {
+  background: var(--surface-2);
+  aspect-ratio: 16 / 10;
+  width: 100%;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+}
+.browser .frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* Placeholder slot — shown when no image yet, indicates target dimensions */
+.placeholder-slot {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background:
+    linear-gradient(135deg, var(--surface-2) 0%, color-mix(in oklab, var(--surface-2) 80%, var(--primary) 20%) 100%);
+  color: var(--muted);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  text-align: center;
+  padding: 12px;
+  position: relative;
+  overflow: hidden;
+}
+.placeholder-slot::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 1px 1px, color-mix(in oklab, var(--primary) 35%, transparent) 1.2px, transparent 1.2px);
+  background-size: 18px 18px;
+  opacity: .4;
+}
+.placeholder-slot .ps-ico {
+  width: 36px; height: 36px;
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--primary);
+  box-shadow: var(--shadow-sm);
+  position: relative;
+}
+.placeholder-slot .ps-ico svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2; }
+.placeholder-slot .ps-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--primary);
+  position: relative;
+}
+.placeholder-slot .ps-name {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: -.005em;
+  position: relative;
+  text-wrap: balance;
+  max-width: 90%;
+}
+.placeholder-slot .ps-size {
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  background: var(--surface);
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  position: relative;
+}
+
+/* Browser placeholder: smaller text, single line */
+.browser .frame .placeholder-slot { padding: 18px; }
+.browser .frame .placeholder-slot .ps-name { font-size: 14px; }
+
+/* Numbered indicators on screenshots */
+.annotated {
+  position: relative;
+  margin: 0 auto;
+  width: fit-content;
+}
+.annotated .pin {
+  position: absolute;
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 28px; height: 28px;
+  border-radius: 999px;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 800;
+  font-size: 13px;
+  box-shadow: 0 0 0 4px rgba(0, 178, 174, .25), var(--shadow-md);
+  z-index: 3;
+  animation: pop .5s cubic-bezier(.34, 1.56, .64, 1) both;
+}
+@keyframes pop {
+  from { transform: scale(.5); opacity: 0; }
+  to   { transform: scale(1); opacity: 1; }
+}
+
+/* ----------------------- Caption legend --------------------- */
+.legend {
+  list-style: none;
+  margin: 16px 0;
+  display: flex; flex-direction: column; gap: 10px;
+}
+.legend li {
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  gap: 12px;
+  align-items: start;
+  font-size: 14.5px;
+  color: var(--ink-2);
+  line-height: 1.55;
+}
+.legend li .pin-sm {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 24px; height: 24px;
+  border-radius: 999px;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 800;
+  font-size: 12px;
+  margin-top: 1px;
+}
+.legend li strong { color: var(--ink); }
+
+/* ----------------------- App preview card ------------------- */
+.app-preview {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  margin: 20px 0;
+  padding: 14px;
+  background: var(--surface-2);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--line);
+}
+@media (min-width: 720px) {
+  .app-preview { grid-template-columns: 1fr 1fr; }
+}
+.app-preview .label-row {
+  display: flex; align-items: center; gap: 8px;
+  padding: 8px 14px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+.app-preview .label-row::before {
+  content: '';
+  width: 8px; height: 8px;
+  border-radius: 999px;
+  background: var(--primary);
+}
+
+/* ----------------------- App bottom nav --------------------- */
+.bottomnav {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 18px;
+  z-index: 40;
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 6px;
+  background: color-mix(in oklab, var(--surface) 96%, transparent);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-lg);
+  transition: all .3s ease;
+}
+.bottomnav a {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 9px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  transition: all .2s ease;
+  white-space: nowrap;
+}
+.bottomnav a svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 2; }
+.bottomnav a:hover { color: var(--primary); background: var(--primary-100); }
+.bottomnav a.active { color: var(--primary); background: var(--primary-100); }
+.bottomnav a span.txt { display: none; }
+@media (min-width: 480px) {
+  .bottomnav a span.txt { display: inline; }
+}
+
+/* ----------------------- Back to top ------------------------ */
+.back-top {
+  position: fixed;
+  right: 22px;
+  bottom: 90px;
+  z-index: 41;
+  width: 44px; height: 44px;
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 999px;
+  background: var(--primary);
+  color: #fff;
+  box-shadow: var(--shadow-md);
+  transition: all .25s ease;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(10px);
+}
+/* Reveal on scroll using :target/sibling? — fallback: always show */
+.back-top { opacity: 1; pointer-events: auto; transform: none; }
+.back-top:hover { background: var(--primary-600); transform: translateY(-2px); }
+.back-top svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 2.4; }
+
+/* ----------------------- KPI mini card (dashboard) ---------- */
+.kpi-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin: 10px 0 14px;
+}
+@media (min-width: 720px) {
+  .kpi-row { grid-template-columns: repeat(4, 1fr); }
+}
+@media (min-width: 760px) {
+  body:has(#device-mobile:checked) .kpi-row { grid-template-columns: repeat(2, 1fr); }
+}
+.kpi {
+  padding: 13px 15px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--kpi-accent, var(--primary));
+  display: flex; flex-direction: column; gap: 5px;
+}
+.kpi .k-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--muted);
+  display: flex; align-items: center; gap: 6px;
+}
+.kpi .k-label::before {
+  content: '';
+  width: 7px; height: 7px;
+  border-radius: 2px;
+  background: var(--kpi-accent, var(--primary));
+}
+.kpi .k-value {
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -.01em;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.kpi.blue { --kpi-accent: #2A6FDB; }
+.kpi.green { --kpi-accent: #1E9E5A; }
+.kpi.acc { --kpi-accent: var(--primary); }
+
+/* Mini bar chart mock ("gráfico mensal") */
+.chart-mock {
+  display: flex;
+  align-items: flex-end;
+  gap: 7px;
+  height: 96px;
+  padding: 14px 16px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  margin: 4px 0 6px;
+}
+.chart-mock .bar {
+  flex: 1;
+  min-height: 6px;
+  background: linear-gradient(180deg, var(--primary), color-mix(in oklab, var(--primary) 35%, transparent));
+  border-radius: 5px 5px 0 0;
+  transition: height .3s ease;
+}
+
+/* ----------------------- Tabs (CSS only via :checked) ------- */
+.tabs {
+  margin: 18px 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.tabs-head {
+  display: flex;
+  gap: 4px;
+  padding: 6px;
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--line);
+}
+.tabs-head label {
+  flex: 1;
+  text-align: center;
+  padding: 9px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all .2s ease;
+}
+.tabs-head label:hover { color: var(--ink); }
+.tabs-panel { display: none; padding: 20px; }
+/* Robust CSS-only tabs: panels are <section>, head is <div>, so
+   section.tabs-panel:nth-of-type(N) counts only the panels. */
+.tabs > input[type="radio"]:nth-of-type(1):checked ~ .tabs-head label:nth-of-type(1),
+.tabs > input[type="radio"]:nth-of-type(2):checked ~ .tabs-head label:nth-of-type(2),
+.tabs > input[type="radio"]:nth-of-type(3):checked ~ .tabs-head label:nth-of-type(3) {
+  background: var(--surface);
+  color: var(--primary);
+  box-shadow: var(--shadow-sm);
+}
+.tabs > input[type="radio"]:nth-of-type(1):checked ~ section.tabs-panel:nth-of-type(1),
+.tabs > input[type="radio"]:nth-of-type(2):checked ~ section.tabs-panel:nth-of-type(2),
+.tabs > input[type="radio"]:nth-of-type(3):checked ~ section.tabs-panel:nth-of-type(3) {
+  display: block;
+  animation: fade-up .35s ease;
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* ----------------------- Field tag chip --------------------- */
+.field-chip {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-2);
+  margin: 2px 4px 2px 0;
+}
+.field-chip.required::after {
+  content: '*';
+  color: var(--danger);
+  font-weight: 800;
+}
+
+/* ----------------------- Field grid ------------------------- */
+.fields {
+  display: flex; flex-wrap: wrap;
+  gap: 6px;
+  margin: 12px 0 18px;
+}
+
+/* ----------------------- Footer ----------------------------- */
+.footer {
+  padding: 60px 20px 120px;
+  text-align: center;
+  border-top: 1px solid var(--line);
+  margin-top: 64px;
+}
+.footer img { height: 34px; margin: 0 auto 14px; }
+.footer p {
+  color: var(--muted);
+  font-size: 13.5px;
+  max-width: 420px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+.footer .small { font-size: 12px; margin-top: 10px; color: var(--muted-2); }
+
+/* ----------------------- Info cards (compact) -------------- */
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin: 14px 0 18px;
+}
+@media (min-width: 640px) {
+  .info-grid.cols-2 { grid-template-columns: repeat(2, 1fr); }
+  .info-grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+}
+.info-card {
+  padding: 16px 18px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  display: flex; flex-direction: column; gap: 8px;
+  transition: all .2s ease;
+}
+.info-card:hover {
+  border-color: var(--primary);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+.info-card .ic-head {
+  display: flex; align-items: center; gap: 10px;
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--ink);
+}
+.info-card .ic-icon {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 30px; height: 30px;
+  border-radius: 9px;
+  background: var(--primary-100);
+  color: var(--primary);
+  flex-shrink: 0;
+}
+.info-card .ic-icon svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 2; }
+.info-card p {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.5;
+  margin: 0;
+}
+.info-card .ic-tag {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  background: var(--primary-100);
+  color: var(--primary);
+  align-self: flex-start;
+}
+
+/* ----------------------- Term tooltip (CSS-only) ------------ */
+.term {
+  position: relative;
+  display: inline-block;
+  border-bottom: 1.5px dashed var(--primary);
+  cursor: help;
+  color: inherit;
+  font-weight: 600;
+  padding: 0 1px;
+  transition: color .2s ease;
+}
+.term:hover, .term:focus-visible { color: var(--primary); outline: none; }
+.term .tip {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 50%;
+  transform: translateX(-50%) translateY(4px);
+  width: max-content;
+  max-width: 260px;
+  padding: 10px 14px;
+  background: var(--ink);
+  color: #fff;
+  font-size: 12.5px;
+  font-weight: 500;
+  line-height: 1.45;
+  border-radius: 10px;
+  box-shadow: var(--shadow-lg);
+  opacity: 0;
+  pointer-events: none;
+  transition: all .25s ease;
+  z-index: 30;
+  white-space: normal;
+  text-align: left;
+  letter-spacing: 0;
+}
+.term .tip::after {
+  content: '';
+  position: absolute;
+  top: 100%; left: 50%;
+  transform: translateX(-50%);
+  border: 6px solid transparent;
+  border-top-color: var(--ink);
+}
+.term:hover .tip, .term:focus-visible .tip, .term:active .tip {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateX(-50%) translateY(0);
+}
+@media (max-width: 600px) {
+  .term .tip {
+    left: 0; transform: translateY(4px);
+    max-width: min(80vw, 260px);
+  }
+  .term .tip::after { left: 20px; transform: none; }
+  .term:hover .tip, .term:focus-visible .tip, .term:active .tip {
+    transform: translateY(0);
+  }
+}
+
+/* ----------------------- Status mini-cards ------------------ */
+.status-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin: 12px 0 16px;
+}
+@media (min-width: 480px) {
+  .status-grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 420px) {
+  .status-grid.cols-3 { grid-template-columns: 1fr; }
+}
+.status-mini {
+  padding: 14px 14px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  display: flex; flex-direction: column; gap: 6px;
+  text-align: center;
+  align-items: center;
+  transition: all .2s ease;
+}
+.status-mini:hover { transform: translateY(-2px); box-shadow: var(--shadow-sm); }
+.status-mini .sm-ico {
+  width: 36px; height: 36px;
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 999px;
+  background: var(--primary-100);
+  color: var(--primary);
+  margin-bottom: 2px;
+}
+.status-mini .sm-ico svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2.2; }
+.status-mini .sm-label {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--ink);
+  letter-spacing: -.005em;
+}
+.status-mini p {
+  font-size: 12.5px;
+  color: var(--muted);
+  line-height: 1.45;
+  margin: 0;
+}
+.status-mini.active { background: linear-gradient(135deg, var(--primary-50), var(--primary-100)); border-color: var(--primary); }
+.status-mini.active .sm-label { color: var(--primary); }
+.status-mini.inactive { background: var(--danger-bg); border-color: color-mix(in oklab, var(--danger) 22%, transparent); }
+.status-mini.inactive .sm-ico { background: color-mix(in oklab, var(--danger) 16%, transparent); color: var(--danger); }
+.status-mini.inactive .sm-label { color: var(--danger); }
+
+/* ----------------------- Status pill ------------------------ */
+.status-pill {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  background: var(--primary-100);
+  color: var(--primary);
+}
+.status-pill.warn { background: var(--warn-bg); color: var(--warn); }
+.status-pill.danger { background: var(--danger-bg); color: var(--danger); }
+.status-pill.info { background: var(--info-bg); color: var(--info); }
+.status-pill::before {
+  content: '';
+  width: 6px; height: 6px;
+  border-radius: 999px;
+  background: currentColor;
+}
+
+/* ----------------------- Responsive ------------------------- */
+.chapter-head { padding: 0 var(--section-pad); }
+.chapter-head, .section { width: 100%; }
+/* Cap text width inside sections when there's no showcase row */
+.section > p,
+.section > h4,
+.section > .bullets,
+.section > .steps,
+.section > .callout,
+.section > .fields {
+  max-width: 100%;
+}
+body:has(#device-desktop:checked) .section > p,
+body:has(#device-desktop:checked) .section > h4,
+body:has(#device-desktop:checked) .section > .bullets,
+body:has(#device-desktop:checked) .section > .steps,
+body:has(#device-desktop:checked) .section > .callout,
+body:has(#device-desktop:checked) .section > .fields {
+  max-width: 100%;
+}
+
+@media (max-width: 760px) {
+  .chapter { padding: 40px 0 20px; }
+  .chapter-head { margin-bottom: 22px; padding: 0 18px; }
+  .section { padding: 0 18px 26px; }
+  .section h3 { margin-bottom: 10px; }
+  .showcase { gap: 18px; margin: 16px 0; }
+  .steps li { padding: 14px 16px; gap: 12px; grid-template-columns: 30px 1fr; }
+  .steps li::before { width: 26px; height: 26px; font-size: 12px; }
+  .callout { padding: 14px 16px; gap: 12px; margin: 14px 0; grid-template-columns: 32px 1fr; }
+  .callout .ico { width: 26px; height: 26px; }
+  .legend li { font-size: 14px; gap: 10px; grid-template-columns: 24px 1fr; }
+  .legend li .pin-sm { width: 22px; height: 22px; font-size: 11px; }
+  .phone { width: 240px; height: 504px; padding: 13px 10px; border-radius: 36px; }
+  .phone::before { width: 80px; height: 19px; top: 8px; }
+  .phone .screen { width: 220px; height: 478px; border-radius: 26px; }
+  .browser-bar { padding: 8px 10px; }
+  .browser-bar .url { font-size: 10px; padding: 4px 8px; }
+  .browser-bar .dots span { width: 9px; height: 9px; }
+  .placeholder-slot .ps-ico { width: 32px; height: 32px; }
+  .placeholder-slot .ps-ico svg { width: 16px; height: 16px; }
+  .placeholder-slot .ps-name { font-size: 12.5px; }
+  .placeholder-slot .ps-size { font-size: 10px; }
+  .placeholder-slot .ps-label { font-size: 10px; }
+  .kpi-row { gap: 8px; grid-template-columns: repeat(2, 1fr); }
+  .kpi { padding: 12px 14px; }
+  .kpi .k-value { font-size: 17px; }
+  .tabs-panel { padding: 16px; }
+  .toc-grid { grid-template-columns: 1fr; gap: 10px; }
+  .toc-card { padding: 18px 20px; }
+  .info-grid.cols-2 { grid-template-columns: 1fr; }
+  .info-grid.cols-3 { grid-template-columns: 1fr; }
+  .status-grid { gap: 8px; }
+  .status-mini { padding: 12px 10px; }
+  .status-mini .sm-ico { width: 32px; height: 32px; }
+}
+@media (max-width: 600px) {
+  .hero { padding: 40px 16px 24px; }
+  .hero h1 { font-size: clamp(28px, 8vw, 38px); }
+  .hero p.lead { font-size: 15.5px; }
+  .hero-showcase { height: auto; min-height: 340px; }
+  .topbar-inner { padding: 10px 12px; gap: 8px; }
+  .topbar .brand small { display: none; }
+  .topbar .brand span { font-size: 13px; }
+  .device-toggle label { padding: 6px 10px; font-size: 12px; }
+  .device-toggle label svg { width: 12px; height: 12px; }
+  .device-toggle label .text-label { display: none; }
+  .back-top { right: 14px; bottom: 78px; width: 38px; height: 38px; }
+  .toc { padding: 0 16px; }
+  .footer { padding: 40px 16px 110px; }
+  .bottomnav { left: 14px; right: 14px; transform: none; justify-content: space-around; }
+  .bottomnav a { padding: 8px 10px; }
+}
+@media (max-width: 380px) {
+  .phone { width: 210px; height: 442px; padding: 11px 9px; border-radius: 32px; }
+  .phone::before { width: 70px; height: 17px; top: 7px; }
+  .phone .screen { width: 192px; height: 420px; border-radius: 22px; }
+  .section { padding: 0 14px 22px; }
+  .chapter-head { padding: 0 14px; }
+  .hero { padding: 32px 14px 20px; }
+  .device-toggle label { padding: 5px 8px; font-size: 11px; gap: 4px; }
+}
+
+/* ----------------------- Print ------------------------------ */
+@media print {
+  .topbar, .bottomnav, .back-top { display: none !important; }
+  .chapter { page-break-after: always; }
+}
+</style>
+<link rel="icon" href="a0.svg" type="image/svg+xml">
+
+<style>
+/* ============================================================
+   Local overrides
+   ============================================================ */
+
+/* Hero — centered stacked layout: text on top, phone below */
+.hero {
+  padding: 64px 24px 56px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.hero-stack {
+  max-width: 760px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+.hero-stack h1 {
+  font-size: clamp(34px, 6vw, 60px);
+  font-weight: 800;
+  letter-spacing: -.025em;
+  line-height: 1.04;
+  color: var(--ink);
+  text-wrap: balance;
+  margin: 0;
+}
+.hero-stack h1 span { color: var(--primary); }
+.hero-stack p.lead {
+  font-size: 17px;
+  color: var(--muted);
+  max-width: 520px;
+  text-wrap: pretty;
+  margin: 0;
+}
+.hero-stack .hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+/* Phone showcase under chips — with teal glow */
+.hero-phone {
+  position: relative;
+  margin: 36px auto 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  width: 100%;
+  max-width: 520px;
+}
+.hero-phone::before {
+  content: '';
+  position: absolute;
+  inset: -20% -10% -10% -10%;
+  background:
+    radial-gradient(50% 50% at 50% 50%, color-mix(in oklab, var(--primary) 35%, transparent) 0%, transparent 65%);
+  filter: blur(40px);
+  z-index: -1;
+  pointer-events: none;
+  animation: glow-pulse 4s ease-in-out infinite;
+}
+.hero-phone .phone {
+  animation: float-soft 5s ease-in-out infinite;
+}
+@keyframes glow-pulse {
+  0%, 100% { opacity: .8; transform: scale(1); }
+  50%      { opacity: 1; transform: scale(1.06); }
+}
+@keyframes float-soft {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-12px); }
+}
+
+/* Chapter heads: pill-style number same height as title */
+.chapter-head { padding: 0 var(--section-pad); }
+.chapter-head .ch-tag { display: none !important; }
+.chapter-head h2 { margin-bottom: 6px; }
+.chapter-head p.intro { margin-top: 12px; font-size: 16px; color: var(--muted); max-width: 100%; }
+
+/* Showcase content side: text aligned LEFT, no constrained max-width */
+.showcase > div { min-width: 0; }
+.showcase .content-side { display: flex; flex-direction: column; gap: 14px; }
+.showcase .content-side > :first-child { margin-top: 0; }
+.showcase .device { display: flex; justify-content: center; }
+
+/* Mobile-view side-by-side: comfortable reading column, phone close to text */
+@media (min-width: 760px) {
+  body:has(#device-mobile:checked) .section {
+    max-width: var(--container);
+  }
+  body:has(#device-mobile:checked) .chapter-head {
+    max-width: var(--container);
+  }
+  body:has(#device-mobile:checked) .showcase.row {
+    grid-template-columns: 272px minmax(0, 1fr) !important;
+    gap: 32px !important;
+  }
+  body:has(#device-mobile:checked) .showcase.row.reverse {
+    grid-template-columns: minmax(0, 1fr) 272px !important;
+  }
+}
+
+/* TOC card: number + title same line */
+.toc-card .num { width: 36px; height: 36px; }
+
+/* TOC grid sized correctly with wider section */
+body:has(#device-mobile:checked) .toc-grid { max-width: var(--container); }
+
+/* Hero on small screens */
+@media (max-width: 600px) {
+  .hero { padding: 40px 18px 32px; }
+  .hero-stack { gap: 14px; }
+  .hero-stack h1 { font-size: clamp(23px, 6.6vw, 31px); }
+  .hero-stack p.lead { font-size: 15px; }
+  .hero-phone { margin-top: 24px; }
+}
+</style>
+</head>
+<body>
+
+
+<!-- Hidden state inputs (siblings of body for :has selectors) -->
+<input class="ctrl" type="checkbox" id="theme" aria-label="Alternar modo escuro">
+<input class="ctrl" type="radio" name="device" id="device-mobile" checked="" aria-label="Versão mobile">
+<input class="ctrl" type="radio" name="device" id="device-desktop" aria-label="Versão desktop">
+
+<!-- ============================================================ Top bar ============================================================ -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="#topo" class="brand">
+      <img src="a0.svg" alt="PHD">
+      <span>Manual<small>App Sales</small></span>
+    </a>
+    <div class="spacer"></div>
+
+    <div class="device-toggle" role="tablist" aria-label="Selecionar dispositivo">
+      <label for="device-mobile">
+        <svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"></rect><line x1="11" y1="18" x2="13" y2="18"></line></svg>
+        <span class="text-label">Mobile</span>
+      </label>
+      <label for="device-desktop">
+        <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+        <span class="text-label">Desktop</span>
+      </label>
+    </div>
+
+    <label for="theme" class="theme-toggle" title="Alternar modo escuro">
+      <svg class="moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"></path></svg>
+      <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><line x1="12" y1="2" x2="12" y2="5"></line><line x1="12" y1="19" x2="12" y2="22"></line><line x1="2" y1="12" x2="5" y2="12"></line><line x1="19" y1="12" x2="22" y2="12"></line><line x1="4.93" y1="4.93" x2="7.05" y2="7.05"></line><line x1="16.95" y1="16.95" x2="19.07" y2="19.07"></line><line x1="4.93" y1="19.07" x2="7.05" y2="16.95"></line><line x1="16.95" y1="7.05" x2="19.07" y2="4.93"></line></svg>
+    </label>
+  </div>
+</header>
+
+<!-- ============================================================ Hero ============================================================ -->
+<section class="hero" id="topo">
+  <div class="hero-stack">
+    <span class="eyebrow">Versão 1.0 · Atualizado em 05/2026</span>
+    <h1>Tudo o que você precisa<br class="br-m1"> pra <br class="br-d1"><span>vender mais rápido</span><br class="br-m2"> pelo App Sales.</h1>
+    <p class="lead">Um guia prático, direto ao ponto e construído pra você dominar o sistema em minuto.</p>
+    <div class="hero-meta">
+      <span class="chip"><strong>6</strong> capítulos</span>
+      <span class="chip"><strong>25</strong> tópicos</span>
+      <span class="chip">~ <strong>12 min</strong> de leitura</span>
+    </div>
+  </div>
+  <div class="hero-phone">
+    <div class="mobile-only">
+      <div class="phone">
+        <div class="screen">
+          <img src="a3.jpg" alt="Tela inicial do App Sales">
+        </div>
+      </div>
+    </div>
+    <div class="desktop-only">
+      <div class="browser">
+        <div class="browser-bar"><div class="dots"><span></span><span></span><span></span></div><div class="url">Tela inicial — App Sales</div></div>
+        <div class="frame"><img src="a1.jpg" alt="Tela inicial — App Sales"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ Sumário ============================================================ -->
+<nav class="toc" aria-label="Sumário do manual">
+  <div class="toc-grid">
+    <a class="toc-card" href="#cap-1"><span class="num">01</span><h3>Página de Login</h3><p>Acesso ao sistema e recuperação de senha</p></a>
+    <a class="toc-card" href="#cap-2"><span class="num">02</span><h3>Página Home</h3><p>O menu principal e painel de métricas</p></a>
+    <a class="toc-card" href="#cap-3"><span class="num">03</span><h3>Orçamento</h3><p>Criação completa de um orçamento</p></a>
+    <a class="toc-card" href="#cap-4"><span class="num">04</span><h3>Cliente</h3><p>Cadastro, edição, endereços e arquivos</p></a>
+    <a class="toc-card" href="#cap-5"><span class="num">05</span><h3>Pedido</h3><p>Listagem, detalhes e associação de pacientes</p></a>
+    <a class="toc-card" href="#cap-6"><span class="num">06</span><h3>Produto</h3><p>Consulta de produtos por empresa</p></a>
+  </div>
+</nav>
+
+<!-- ============================================================ Capítulo 1 ============================================================ -->
+<article class="chapter" id="cap-1">
+  <header class="chapter-head">
+    <h2><span class="ch-num-inline">01</span> Página de Login</h2>
+    <p class="intro">A porta de entrada do sistema. Aqui você acessa com suas credenciais ou recupera a senha caso tenha esquecido.</p>
+  </header>
+
+  <!-- 1.1 — phone right, content left -->
+  <section class="section">
+    <div class="showcase row reverse">
+      <div class="device">
+        <div class="mobile-only">
+          <div class="phone"><div class="screen"><img src="a4.jpg" alt="Tela de Login"></div></div>
+        </div>
+        <div class="desktop-only">
+          <div class="browser"><div class="browser-bar"><div class="dots"><span></span><span></span><span></span></div><div class="url">Tela de Login</div></div><div class="frame"><img src="a2.jpg" alt="Tela de Login"></div></div>
+        </div>
+      </div>
+      <div class="content-side">
+        <h3><span class="h-num">1.1</span> <span class="h-ico"><svg viewBox="0 0 24 24"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path><polyline points="10 17 15 12 10 7"></polyline><line x1="15" y1="12" x2="3" y2="12"></line></svg></span> Acesso ao Sistema</h3>
+        <p class="mobile-only">A página de Login é a primeira tela exibida ao abrir o aplicativo. Informe suas credenciais e siga para a Home.</p>
+        <p class="desktop-only">A página de Login é a primeira interface exibida ao acessar o sistema pelo navegador. Informe suas credenciais e siga para a Home.</p>
+        <h4>Campos da tela</h4>
+        <ul class="bullets">
+          <li><strong>Usuário</strong> — informe o usuário cadastrado pela sua gestora.</li>
+          <li><strong>Senha</strong> — digite a senha de acesso.</li>
+          <li><strong>Ícone de olho</strong> — permite visualizar temporariamente os caracteres digitados, facilitando a conferência.</li>
+          <li><strong>Botão Entrar</strong> — <span class="mobile-only inline">toque</span><span class="desktop-only inline">clique</span> para acessar a Página Home.</li>
+        </ul>
+        <div class="callout tip">
+          <span class="ico"><svg viewBox="0 0 24 24"><path d="M9 18h6"></path><path d="M10 22h4"></path><path d="M12 2a7 7 0 0 0-4 12.5V17h8v-2.5A7 7 0 0 0 12 2Z"></path></svg></span>
+          <div><span class="label">Dica</span><p>Ao lado do campo Senha há o link <strong>"Esqueceu sua senha?"</strong> — use sempre que precisar redefinir sua senha.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1.2 — phone right, content left -->
+  <section class="section">
+    <div class="showcase row reverse">
+      <div class="content-side">
+        <h3><span class="h-num">1.2</span> <span class="h-ico"><svg viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="5.5"></circle><path d="m21 2-9.6 9.6"></path><path d="m15.5 7.5 3 3L22 7l-3-3"></path></svg></span> Recuperação de Senha</h3>
+        <p>Ao selecionar <strong>"Esqueceu sua senha?"</strong>, você será direcionado para a janela de recuperação de acesso. Informe o e-mail cadastrado e siga os passos abaixo.</p>
+        <ol class="steps">
+          <li><p><strong>Informe o e-mail</strong> cadastrado no sistema no campo indicado.</p></li>
+          <li><p><strong><span class="mobile-only inline">Toque em</span><span class="desktop-only inline">Clique em</span> ENVIAR</strong> para que o sistema processe sua solicitação.</p></li>
+          <li><p>O sistema envia uma <strong>senha temporária</strong> para o e-mail informado.</p></li>
+          <li><p>Use a senha temporária para acessar e <strong>redefina sua senha</strong> na próxima tela.</p></li>
+        </ol>
+        <div class="callout info">
+          <span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg></span>
+          <div><span class="label">Importante</span><p>Abaixo do botão <strong>ENVIAR</strong> há o botão <strong>Voltar</strong>, que retorna à tela de Login.</p></div>
+        </div>
+        <div class="callout warn">
+          <span class="ico"><svg viewBox="0 0 24 24"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg></span>
+          <div><span class="label">Atenção</span><p>Se o e-mail informado <strong>não estiver cadastrado no sistema</strong>, o envio não ocorrerá. Confirme com sua gestora qual o e-mail vinculado ao seu acesso.</p></div>
+        </div>
+      </div>
+      <div class="device">
+        <div class="mobile-only">
+          <div class="phone"><div class="screen"><img src="a22.jpg" alt="Tela de redefinir senha"></div></div>
+        </div>
+        <div class="desktop-only">
+          <div class="browser"><div class="browser-bar"><div class="dots"><span></span><span></span><span></span></div><div class="url">Redefinir Senha</div></div><div class="frame"><img src="a10.jpg" alt="Redefinir Senha"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</article>
+
+<!-- ============================================================ Capítulo 2 ============================================================ -->
+<article class="chapter" id="cap-2">
+  <header class="chapter-head">
+    <h2><span class="ch-num-inline">02</span> Página Home</h2>
+    <p class="intro">A central de comando do App Sales. É daqui que você acessa todas as funcionalidades e acompanha seus indicadores de venda.</p>
+  </header>
+
+  <!-- 2.1 — phone left, content right -->
+  <section class="section">
+    <div class="showcase row">
+      <div class="device">
+        <div class="mobile-only"><div class="phone"><div class="screen"><img src="a9.jpg" alt="Tela Home com painel de indicadores"></div></div></div>
+        <div class="desktop-only"><div class="browser"><div class="browser-bar"><div class="dots"><span></span><span></span><span></span></div><div class="url">Página Home — Indicadores</div></div><div class="frame"><img src="a6.jpg" alt="Página Home — Indicadores"></div></div></div>
+      </div>
+      <div class="content-side">
+        <h3><span class="h-num">2.1</span> <span class="h-ico"><svg viewBox="0 0 24 24"><rect width="7" height="7" x="3" y="3" rx="1"></rect><rect width="7" height="7" x="14" y="3" rx="1"></rect><rect width="7" height="7" x="14" y="14" rx="1"></rect><rect width="7" height="7" x="3" y="14" rx="1"></rect></svg></span> Visão Geral</h3>
+        <p>Esta é a janela de Menu, onde estão os principais botões de acesso às funcionalidades do sistema: <strong>Cliente</strong>, <strong>Pedidos</strong> e <strong>Produtos</strong>. Na parte inferior, o sistema apresenta um painel informativo com seus indicadores do mês.</p>
+        <h4>Atalhos principais</h4>
+        <ul class="bullets">
+          <li><strong>Cliente</strong> — pesquise e cadastre clientes (profissionais ou empresas).</li>
+          <li><strong>Pedidos</strong> — visualize, edite e acompanhe o status dos pedidos.</li>
+          <li><strong>Produtos</strong> — consulte o catálogo da PHD e da WIVAMED.</li>
+        </ul>
+        <h4>Painel de indicadores</h4>
+        <div class="kpi-row">
+          <div class="kpi blue"><span class="k-label">Orçamentos</span><span class="k-value">0</span></div>
+          <div class="kpi blue"><span class="k-label">Total Orçado</span><span class="k-value">R$ 0,00</span></div>
+          <div class="kpi green"><span class="k-label">Vendas</span><span class="k-value">0</span></div>
+          <div class="kpi green"><span class="k-label">Total Vendido</span><span class="k-value">R$ 0,00</span></div>
+        </div>
+        <p>Logo abaixo, um <strong>gráfico mensal</strong> mostra o volume de pedidos criados durante o mês.</p>
+        <div class="chart-mock" aria-hidden="true">
+          <span class="bar" style="height:32%"></span>
+          <span class="bar" style="height:56%"></span>
+          <span class="bar" style="height:40%"></span>
+          <span class="bar" style="height:74%"></span>
+          <span class="bar" style="height:48%"></span>
+          <span class="bar" style="height:88%"></span>
+          <span class="bar" style="height:62%"></span>
+        </div>
+        <div class="callout info">
+          <span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg></span>
+          <div><span class="label">Observação</span><p>Ao iniciar um novo mês, o gráfico é automaticamente <strong>reiniciado (zerado)</strong>.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2.2 — phone right, content left -->
+  <section class="section">
+    <div class="showcase row reverse">
+      <div class="content-side">
+        <h3><span class="h-num">2.2</span> <span class="h-ico"><svg viewBox="0 0 24 24"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></span> Botões do Menu</h3>
+        <p>Conheça cada um dos botões fixos do app:</p>
+        <ol class="steps">
+          <li><p><strong><svg class="ico-inline" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg>Home</strong> — Retorna para a Página Home (Menu), independentemente de onde você estiver no aplicativo.</p></li>
+          <li><p><strong><svg class="ico-inline" viewBox="0 0 24 24"><path d="M13 16H8"></path><path d="M14 8H8"></path><path d="M16 12H8"></path><path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z"></path></svg>Orçamento</strong> — Direciona para a tela de criação de novos orçamentos. Veja o capítulo 3.</p></li>
+          <li><p><strong><svg class="ico-inline" viewBox="0 0 24 24"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"></path><circle cx="12" cy="12" r="3"></circle></svg>Configurações</strong> — Abre um painel lateral com três ações: alterar tema (claro/escuro/sistema), alterar senha e sair.</p></li>
+        </ol>
+        <h4>Painel de Configurações</h4>
+        <ul class="bullets">
+          <li><strong>Alteração de tema</strong> — escolha entre claro, escuro ou seguir o padrão do sistema.</li>
+          <li><strong>Alterar senha</strong> — abre uma janela específica para redefinição.</li>
+          <li><strong>Sair</strong> — encerra a sessão e retorna à tela de Login.</li>
+        </ul>
+        <div class="callout tip">
+          <span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg></span>
+          <div><span class="label">Dica</span><p>O painel de Configurações <strong>aparece sobreposto à tela atual</strong>, sem te tirar do contexto. Para fechar, <span class="mobile-only inline">toque</span><span class="desktop-only inline">clique</span> no <strong>X</strong> no canto superior direito.</p></div>
+        </div>
+      </div>
+      <div class="device">
+        <div class="mobile-only"><div class="phone"><div class="screen"><img src="a23.jpg" alt="Botões fixos e menu inferior"></div></div></div>
+        <div class="desktop-only"><div class="browser"><div class="browser-bar"><div class="dots"><span></span><span></span><span></span></div><div class="url">Botões do Menu</div></div><div class="frame"><img src="a36.jpg" alt="Botões do Menu"></div></div></div>
+      </div>
+    </div>
+  </section>
+</article>
+
+<!-- ============================================================ Capítulo 3 ============================================================ -->
+<article class="chapter" id="cap-3">
+  <header class="chapter-head">
+    <h2><span class="ch-num-inline">03</span> Janela de Orçamento</h2>
+    <p class="intro">O coração do App Sales: aqui você cria os orçamentos que viram pedidos. Veja o fluxo completo, do início ao botão final.</p>
+  </header>
+
+  <!-- 3.1 — phone left, content right -->
+  <section class="section">
+    <div class="showcase row">
+      <div class="device">
+        <div class="mobile-only"><div class="phone"><div class="screen"><img src="a12.jpg" alt="Tela de escolha da empresa: PHD, WIVAMED e Pharmaceutical"></div></div></div>
+        <div class="desktop-only"><div class="browser"><div class="browser-bar"><div class="dots"><span></span><span></span><span></span></div><div class="url">Escolha da Empresa</div></div><div class="frame"><img src="a29.jpg" alt="Escolha da Empresa"></div></div></div>
+      </div>
+      <div class="content-side">
+        <h3><span class="h-num">3.1</span> <span class="h-ico"><svg viewBox="0 0 24 24"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"></path><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"></path><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"></path><path d="M10 6h4"></path><path d="M10 10h4"></path><path d="M10 14h4"></path></svg></span> Escolha da empresa</h3>
+        <p>Ao selecionar o botão <strong>Orçamento</strong> na Home, você verá três botões: <strong>PHD</strong>, <strong>WIVAMED</strong> e <strong>Pharmaceutical</strong>. Escolha por qual das empresas o orçamento será realizado.</p>
+        <h4>Qual catálogo escolher?</h4>
+        <div class="status-grid cols-3">
+          <div class="status-mini active">
+            <span class="sm-ico"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></span>
+            <span class="sm-label">PHD</span>
+            <p>Catálogo da PHD do Brasil.</p>
+          </div>
+          <div class="status-mini active">
+            <span class="sm-ico"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></span>
+            <span class="sm-label">WIVAMED</span>
+            <p>Catálogo da WIVAMED.</p>
+          </div>
+          <div class="status-mini active">
+            <span class="sm-ico"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></span>
+            <span class="sm-label">Pharmaceutical</span>
+            <p>Catálogo da linha Pharmaceutical.</p>
+          </div>
+        </div>
+        <div class="callout info">
+          <span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg></span>
+          <div><span class="label">Por que escolher?</span><p>Cada empresa possui um <strong>catálogo de produtos próprio</strong>. A escolha define qual catálogo será carregado na próxima tela.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3.2 — phone right, clickable field list left -->
+  <section class="section">
+    <div class="showcase row reverse">
+      <div class="content-side">
+        <h3><span class="h-num">3.2</span> <span class="h-ico"><svg viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><line x1="12" y1="18" x2="12" y2="12"></line><line x1="9" y1="15" x2="15" y2="15"></line></svg></span> Criando o orçamento</h3>
+        <p>Depois de escolher a empresa, o sistema abre a tela de criação. <strong><span class="mobile-only inline">Toque</span><span class="desktop-only inline">Clique</span> em cada campo</strong> abaixo para ver o que preencher (<span class="fr-req">*</span> = obrigatório):</p>
+        <div class="reveal-hint">
+          <svg viewBox="0 0 24 24"><path d="M9 11.5V6a2 2 0 0 1 4 0v4.5"></path><path d="M13 10V4.5a2 2 0 0 1 4 0V12"></path><path d="M17 11.5a2 2 0 0 1 4 0V15a7 7 0 0 1-7 7h-1.5a7 7 0 0 1-6-3.4l-2.3-3.8a2 2 0 0 1 3.3-2.2L9 14"></path></svg>
+          <span class="mobile-only inline">Toque</span><span class="desktop-only inline">Clique</span> para abrir cada campo
+        </div>
+        <div class="field-list">
+          <details class="field-reveal"><summary><span class="fr-name">Cliente <span class="fr-req">*</span></span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">Selecione o cliente previamente cadastrado. Ao <span class="mobile-only inline">tocar</span><span class="desktop-only inline">clicar</span> no campo, abre uma <strong>lista suspensa com barra de pesquisa</strong>.</div></details>
+          <details class="field-reveal"><summary><span class="fr-name">Profissional <span class="fr-req">*</span></span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">Escolha o profissional responsável, também cadastrado no sistema, no mesmo formato de busca.</div></details>
+          <details class="field-reveal"><summary><span class="fr-name">Produtos <span class="fr-req">*</span></span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">Pesquise os produtos que serão incluídos. Cada item aparece em uma lista com <strong>nome, quantidade, preço unitário</strong> (calculado automaticamente) e ícone para excluir.</div></details>
+          <details class="field-reveal"><summary><span class="fr-name">Desconto</span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">Aplique desconto <strong>por produto</strong> (individual) ou um <strong>percentual geral</strong> sobre o total. Detalhes na seção 3.3.</div></details>
+          <details class="field-reveal"><summary><span class="fr-name">Canal de Venda <span class="fr-req">*</span></span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">Por qual meio a venda foi originada: <strong>WhatsApp, Eventos</strong>, entre outros.</div></details>
+          <details class="field-reveal"><summary><span class="fr-name">Método de Pagamento <span class="fr-req">*</span></span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">Forma de pagamento escolhida pelo cliente: <strong>boleto, cartão de crédito, PIX</strong>, entre outros.</div></details>
+          <details class="field-reveal"><summary><span class="fr-name">Entrega no Balcão</span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">Marque se o cliente vai <strong>retirar o pedido na empresa</strong>. O sistema limpa o endereço de entrega automaticamente.</div></details>
+          <details class="field-reveal"><summary><span class="fr-name">Observações</span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">Campo livre para informações adicionais relevantes para a equipe interna.</div></details>
+        </div>
+      </div>
+      <div class="device">
+        <div class="mobile-only"><div class="phone"><div class="screen"><img src="a11.jpg" alt="Criar orçamento"></div></div></div>
+        <div class="desktop-only"><div class="browser"><div class="browser-bar"><div class="dots"><span></span><span></span><span></span></div><div class="url">Criar Orçamento</div></div><div class="frame"><img src="a31.jpg" alt="Criar Orçamento"></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3.3 — phone left, content right -->
+  <section class="section">
+    <div class="showcase row">
+      <div class="device">
+        <div class="mobile-only"><div class="phone"><div class="screen"><img src="a7.jpg" alt="Desconto e frete"></div></div></div>
+        <div class="desktop-only"><div class="browser"><div class="browser-bar"><div class="dots"><span></span><span></span><span></span></div><div class="url">Desconto e Frete</div></div><div class="frame"><img src="a32.jpg" alt="Desconto e Frete"></div></div></div>
+      </div>
+      <div class="content-side">
+        <h3><span class="h-num">3.3</span> <span class="h-ico"><svg viewBox="0 0 24 24"><line x1="19" x2="5" y1="5" y2="19"></line><circle cx="6.5" cy="6.5" r="2.5"></circle><circle cx="17.5" cy="17.5" r="2.5"></circle></svg></span> Desconto e Frete</h3>
+        <p>Existem duas modalidades de desconto. Use os esquemas abaixo para identificar a melhor opção:</p>
+        <h4>Modalidades de desconto</h4>
+        <div class="status-grid">
+          <div class="status-mini">
+            <span class="sm-ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"></rect><polyline points="9 12 11 14 15 10"></polyline></svg></span>
+            <span class="sm-label">Por produto</span>
+            <p>Desconto individual em cada item.</p>
+          </div>
+          <div class="status-mini">
+            <span class="sm-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M8 12h8"></path></svg></span>
+            <span class="sm-label">Geral (%)</span>
+            <p>Percentual sobre o valor total do pedido.</p>
+          </div>
+        </div>
+        <p>No campo <strong>Frete</strong>, <span class="mobile-only inline">toque em</span><span class="desktop-only inline">clique em</span> <strong>"Calcular Frete"</strong> para que o sistema calcule automaticamente com base no total e na região de entrega.</p>
+        <div class="callout warn">
+          <span class="ico"><svg viewBox="0 0 24 24"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg></span>
+          <div><span class="label">Atenção</span><p>Quando o desconto é aplicado, o <strong>valor do frete não é considerado</strong> no cálculo. E o desconto <strong>nunca pode ultrapassar o valor do produto</strong>.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3.4 — phone right, clickable field list left -->
+  <section class="section">
+    <div class="showcase row reverse">
+      <div class="content-side">
+        <h3><span class="h-num">3.4</span> <span class="h-ico"><svg viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="5" rx="2"></rect><line x1="2" x2="22" y1="10" y2="10"></line></svg></span> Resumo, Canal e Pagamento</h3>
+        <p>Logo abaixo da seção de desconto, o <strong>Resumo do Pedido</strong> mostra subtotal, descontos aplicados, frete e total — tudo calculado automaticamente. Em seguida, defina os campos:</p>
+        <div class="field-list">
+          <details class="field-reveal"><summary><span class="fr-name">Canal de Venda <span class="fr-req">*</span></span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">Registra por qual meio a venda foi originada: <strong>WhatsApp, Eventos</strong>, entre outros. Usado para análise comercial.</div></details>
+          <details class="field-reveal"><summary><span class="fr-name">Método de Pagamento <span class="fr-req">*</span></span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">Forma de pagamento escolhida pelo cliente: <strong>boleto, cartão de crédito, PIX</strong>, entre outros.</div></details>
+          <details class="field-reveal"><summary><span class="fr-name">Entrega no Balcão</span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">Se o cliente optar por retirar o pedido na empresa, marque essa opção. O sistema <strong>limpa o endereço de entrega</strong>, indicando retirada presencial.</div></details>
+          <details class="field-reveal"><summary><span class="fr-name">Observações</span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">Campo livre para informações adicionais relevantes para a equipe interna.</div></details>
+        </div>
+      </div>
+      <div class="device">
+        <div class="mobile-only"><div class="phone"><div class="screen"><img src="a42.jpg" alt="Resumo, canal e pagamento"></div></div></div>
+        <div class="desktop-only"><div class="browser"><div class="browser-bar"><div class="dots"><span></span><span></span><span></span></div><div class="url">Resumo, Canal e Pagamento</div></div><div class="frame"><img src="a5.jpg" alt="Resumo, Canal e Pagamento"></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3.5 — phone left, content right -->
+  <section class="section">
+    <div class="showcase row">
+      <div class="device">
+        <div class="mobile-only"><div class="phone"><div class="screen"><img src="a39.jpg" alt="Criar orçamento"></div></div></div>
+        <div class="desktop-only"><div class="browser"><div class="browser-bar"><div class="dots"><span></span><span></span><span></span></div><div class="url">Criar Orçamento</div></div><div class="frame"><img src="a16.jpg" alt="Criar Orçamento"></div></div></div>
+      </div>
+      <div class="content-side">
+        <h3><span class="h-num">3.5</span> <span class="h-ico"><svg viewBox="0 0 24 24"><path d="M21.801 10A10 10 0 1 1 17 3.335"></path><path d="m9 11 3 3L22 4"></path></svg></span> Criar Orçamento</h3>
+        <p>Após preencher todas as informações, <span class="mobile-only inline">toque</span><span class="desktop-only inline">clique</span> no botão <strong>"Criar Orçamento"</strong>. O sistema valida os dados e responde com uma das mensagens abaixo:</p>
+        <div class="callout tip">
+          <span class="ico"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+          <div><span class="label">Sucesso</span><p>Se todos os dados estiverem consistentes, o sistema valida as informações, exibe a mensagem de <strong>"Orçamento criado com sucesso"</strong> e o pedido segue para a <strong>janela de Pedido</strong>.</p></div>
+        </div>
+        <div class="callout danger">
+          <span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg></span>
+          <div><span class="label">Erro</span><p>Se houver alguma inconsistência ou campo ausente, o sistema mostra uma mensagem indicando exatamente <strong>o que precisa ser corrigido</strong> antes de concluir.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</article>
+
+<!-- ============================================================ Capítulo 4 ============================================================ -->
+<article class="chapter" id="cap-4">
+  <header class="chapter-head">
+    <h2><span class="ch-num-inline">04</span> Janela Cliente</h2>
+    <p class="intro">Gerencie toda a base de clientes: pesquise cadastros existentes, crie novos, edite, adicione endereços e anexe documentos.</p>
+  </header>
+
+  <!-- 4.1 -->
+  <section class="section">
+    <div class="showcase row">
+      <div class="device">
+        <div class="mobile-only"><div class="phone"><div class="screen"><img src="a30.jpg" alt="Janela de cliente"></div></div></div>
+        <div class="desktop-only"><div class="browser"><div class="browser-bar"><div class="dots"><span></span><span></span><span></span></div><div class="url">Janela de Cliente</div></div><div class="frame"><img src="a19.jpg" alt="Janela de Cliente"></div></div></div>
+      </div>
+      <div class="content-side">
+        <h3><span class="h-num">4.1</span> <span class="h-ico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></span> Visão geral da janela</h3>
+        <p>Ao selecionar <strong>Cliente</strong> na Home, o sistema abre a janela com a <strong>barra de pesquisa</strong> e, ao lado, o ícone para <strong>cadastro de novo cliente</strong>.</p>
+        <h4>Como começar</h4>
+        <ol class="steps">
+          <li><p>Use a <strong>barra de pesquisa</strong> para localizar clientes já cadastrados.</p></li>
+          <li><p><span class="mobile-only inline">Toque</span><span class="desktop-only inline">Clique</span> no ícone <strong>+ pessoa</strong> ao lado da barra para iniciar um novo cadastro.</p></li>
+        </ol>
+        <h4>Tipos de cadastro</h4>
+        <div class="status-grid">
+          <div class="status-mini">
+            <span class="sm-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"></circle><path d="M5 21v-2a7 7 0 0 1 14 0v2"></path></svg></span>
+            <span class="sm-label">Profissional</span>
+            <p><span class="term" tabindex="0">Pessoa Física<span class="tip">Cadastro de uma pessoa individual (médico, dentista, etc) — identificada pelo CPF.</span></span></p>
+          </div>
+          <div class="status-mini">
+            <span class="sm-ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line></svg></span>
+            <span class="sm-label">Empresa</span>
+            <p><span class="term" tabindex="0">Pessoa Jurídica<span class="tip">Cadastro de uma empresa — identificada pelo CNPJ.</span></span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4.2 -->
+  <section class="section">
+    <h3><span class="h-num">4.2</span> <span class="h-ico"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><line x1="19" x2="19" y1="8" y2="14"></line><line x1="22" x2="16" y1="11" y2="11"></line></svg></span> Cadastro: Profissional ou Empresa</h3>
+    <p>O sistema permite cadastrar clientes como <strong>Profissional</strong> (pessoa física) ou <strong>Empresa</strong> (pessoa jurídica).</p>
+    <div class="reveal-hint"><svg viewBox="0 0 24 24"><path d="M9 11.5V6a2 2 0 0 1 4 0v4.5"></path><path d="M13 10V4.5a2 2 0 0 1 4 0V12"></path><path d="M17 11.5a2 2 0 0 1 4 0V15a7 7 0 0 1-7 7h-1.5a7 7 0 0 1-6-3.4l-2.3-3.8a2 2 0 0 1 3.3-2.2L9 14"></path></svg><span class="mobile-only inline">Toque</span><span class="desktop-only inline">Clique</span> nas abas para ver como cadastrar cada tipo</div>
+
+    <div class="tabs">
+      <input type="radio" name="cli-type" id="cli-prof" class="ctrl" checked="">
+      <input type="radio" name="cli-type" id="cli-emp" class="ctrl">
+      <div class="tabs-head">
+        <label for="cli-prof"><svg class="ico-inline" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"></circle><path d="M5 21v-2a7 7 0 0 1 14 0v2"></path></svg>Profissional</label>
+        <label for="cli-emp"><svg class="ico-inline" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"></rect><path d="M9 22v-4h6v4"></path><path d="M8 6h.01"></path><path d="M16 6h.01"></path><path d="M12 6h.01"></path><path d="M12 10h.01"></path><path d="M8 10h.01"></path><path d="M16 10h.01"></path></svg>Empresa</label>
+      </div>
+
+      <section class="tabs-panel">
+        <div class="showcase row">
+          <div class="device">
+            <div class="mobile-only"><div class="phone"><div class="screen"><img src="a21.jpg" alt="Cadastro profissional"></div></div></div>
+            <div class="desktop-only"><div class="browser"><div class="browser-bar"><div class="dots"><span></span><span></span><span></span></div><div class="url">Cadastro Profissional</div></div><div class="frame"><img src="a8.jpg" alt="Cadastro Profissional"></div></div></div>
+          </div>
+          <div class="content-side">
+            <h4>Campos do cadastro Profissional</h4>
+            <div class="reveal-hint"><svg viewBox="0 0 24 24"><path d="M9 11.5V6a2 2 0 0 1 4 0v4.5"></path><path d="M13 10V4.5a2 2 0 0 1 4 0V12"></path><path d="M17 11.5a2 2 0 0 1 4 0V15a7 7 0 0 1-7 7h-1.5a7 7 0 0 1-6-3.4l-2.3-3.8a2 2 0 0 1 3.3-2.2L9 14"></path></svg><span class="mobile-only inline">Toque</span><span class="desktop-only inline">Clique</span> em cada campo — <span class="fr-req">*</span> obrigatório</div>
+            <div class="field-list">
+              <details class="field-reveal"><summary><span class="fr-name">Nome <span class="fr-req">*</span></span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">Primeiro nome do profissional.</div></details>
+              <details class="field-reveal"><summary><span class="fr-name">Sobrenome <span class="fr-req">*</span></span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">Sobrenome completo do profissional.</div></details>
+              <details class="field-reveal"><summary><span class="fr-name">WhatsApp <span class="fr-req">*</span></span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">Número com DDD (ex: <strong>5511912341234</strong>) — usado para contato e envio do rastreio.</div></details>
+              <details class="field-reveal"><summary><span class="fr-name">Telefone <span class="fr-req">*</span></span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">Telefone fixo ou alternativo (ex: <strong>1112341234</strong>).</div></details>
+              <details class="field-reveal"><summary><span class="fr-name">E-mail <span class="fr-req">*</span></span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">E-mail de contato do profissional.</div></details>
+              <details class="field-reveal"><summary><span class="fr-name">Nascimento <span class="fr-req">*</span></span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">Data de nascimento no formato <strong>dd/mm/aaaa</strong>.</div></details>
+              <details class="field-reveal"><summary><span class="fr-name">Gênero <span class="fr-req">*</span></span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">Selecione o gênero na lista suspensa.</div></details>
+              <details class="field-reveal"><summary><span class="fr-name">CPF <span class="fr-req">*</span></span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body"><strong>Cadastro de Pessoa Física</strong> — documento que identifica unicamente a pessoa no Brasil.</div></details>
+              <details class="field-reveal"><summary><span class="fr-name">RG <span class="fr-req">*</span></span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body"><strong>Registro Geral</strong> — número do documento de identidade.</div></details>
+              <details class="field-reveal"><summary><span class="fr-name">Estado Emissor <span class="fr-req">*</span></span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">Estado (UF) que emitiu o RG.</div></details>
+              <details class="field-reveal"><summary><span class="fr-name">Conselho <span class="fr-req">*</span></span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">Registro profissional, composto por <strong>Estado, Sigla</strong> (ex: CRM, CRO) <strong>e Número</strong> do conselho.</div></details>
+              <details class="field-reveal"><summary><span class="fr-name">Classificação <span class="fr-req">*</span></span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">Categoria do profissional dentro do sistema.</div></details>
+            </div>
+            <div class="callout warn">
+              <span class="ico"><svg viewBox="0 0 24 24"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg></span>
+              <div><span class="label">Atenção</span><p>Todos os campos são <strong>obrigatórios</strong>. O cadastro só é concluído com todos preenchidos corretamente.</p></div>
+            </div>
+            <h4>Concluindo o cadastro</h4>
+            <p><span class="mobile-only inline">Toque</span><span class="desktop-only inline">Clique</span> em <strong>"Criar"</strong>. O sistema valida e exibe <span class="status-pill">Cadastro criado com sucesso</span>; caso contrário, indica o erro.</p>
+            <div class="callout danger">
+              <span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg></span>
+              <div><span class="label">Importante</span><p>Após a criação, <strong>não é possível excluir</strong> o cadastro. Confira tudo antes de salvar.</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="tabs-panel">
+        <div class="showcase row">
+          <div class="device">
+            <div class="mobile-only"><div class="phone"><div class="screen"><img src="a34.jpg" alt="Cadastro empresa"></div></div></div>
+            <div class="desktop-only"><div class="browser"><div class="browser-bar"><div class="dots"><span></span><span></span><span></span></div><div class="url">Cadastro Empresa</div></div><div class="frame"><img src="a44.jpg" alt="Cadastro Empresa"></div></div></div>
+          </div>
+          <div class="content-side">
+            <h4>Campos do cadastro Empresa</h4>
+            <div class="reveal-hint"><svg viewBox="0 0 24 24"><path d="M9 11.5V6a2 2 0 0 1 4 0v4.5"></path><path d="M13 10V4.5a2 2 0 0 1 4 0V12"></path><path d="M17 11.5a2 2 0 0 1 4 0V15a7 7 0 0 1-7 7h-1.5a7 7 0 0 1-6-3.4l-2.3-3.8a2 2 0 0 1 3.3-2.2L9 14"></path></svg><span class="mobile-only inline">Toque</span><span class="desktop-only inline">Clique</span> em cada campo — <span class="fr-req">*</span> obrigatório</div>
+            <div class="field-list">
+              <details class="field-reveal"><summary><span class="fr-name">CNPJ <span class="fr-req">*</span></span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body"><strong>Cadastro Nacional da Pessoa Jurídica</strong> — documento que identifica a empresa no Brasil.</div></details>
+              <details class="field-reveal"><summary><span class="fr-name">Razão Social <span class="fr-req">*</span></span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">Nome oficial da empresa registrado em órgão público — diferente do nome comercial.</div></details>
+              <details class="field-reveal"><summary><span class="fr-name">Complemento Razão</span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">Complemento do nome, quando necessário.</div></details>
+              <details class="field-reveal"><summary><span class="fr-name">WhatsApp <span class="fr-req">*</span></span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">Número com DDD para contato.</div></details>
+              <details class="field-reveal"><summary><span class="fr-name">Telefone <span class="fr-req">*</span></span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">Telefone fixo ou alternativo da empresa.</div></details>
+              <details class="field-reveal"><summary><span class="fr-name">E-mail <span class="fr-req">*</span></span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">E-mail de contato da empresa.</div></details>
+              <details class="field-reveal"><summary><span class="fr-name">Data de Abertura <span class="fr-req">*</span></span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">Data de abertura da empresa (dd/mm/aaaa).</div></details>
+              <details class="field-reveal"><summary><span class="fr-name">Inscrição Estadual</span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">Registro estadual para fins fiscais. Pode <strong>não ser obrigatório</strong> dependendo da atividade.</div></details>
+              <details class="field-reveal"><summary><span class="fr-name">Estado</span><span class="fr-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg></span></summary><div class="fr-body">Estado (UF) onde a empresa está registrada.</div></details>
+            </div>
+            <div class="callout tip">
+              <span class="ico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></span>
+              <div><span class="label">Truque</span><p>Ao inserir o CNPJ e <span class="mobile-only inline">tocar</span><span class="desktop-only inline">clicar</span> em <strong>"Buscar"</strong>, o sistema <strong>preenche automaticamente</strong> várias informações da empresa.</p></div>
+            </div>
+            <h4>Concluindo o cadastro</h4>
+            <p><span class="mobile-only inline">Toque</span><span class="desktop-only inline">Clique</span> em <strong>"Criar"</strong>. O sistema valida e exibe <span class="status-pill">Cadastro criado com sucesso</span>; caso contrário, indica o erro.</p>
+            <div class="callout danger">
+              <span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg></span>
+              <div><span class="label">Importante</span><p>Após a criação, <strong>não é possível excluir</strong> o cadastro. Confira tudo antes de salvar.</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </section>
+
+  <!-- 4.3 -->
+  <section class="section">
+    <div class="showcase row reverse">
+      <div class="content-side">
+        <h3><span class="h-num">4.3</span> <span class="h-ico"><svg viewBox="0 0 24 24"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path><circle cx="12" cy="12" r="3"></circle></svg></span> Visualização do cadastro</h3>
+        <p>Após concluir o cadastro, busque o nome do cliente na barra de pesquisa. O sistema mostra uma janela com todas as informações registradas. Se o cliente tem uma empresa associada, o nome dela também aparece.</p>
+        <h4>Ações disponíveis</h4>
+        <div class="info-grid cols-2">
+          <div class="info-card">
+            <div class="ic-head"><span class="ic-icon"><svg viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path></svg></span> Editar</div>
+            <p>No canto superior direito — abre a edição do cadastro.</p>
+          </div>
+          <div class="info-card">
+            <div class="ic-head"><span class="ic-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></span> Endereço</div>
+            <p>Botão inferior — gerencia endereços do cliente.</p>
+          </div>
+          <div class="info-card">
+            <div class="ic-head"><span class="ic-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></span> Arquivos</div>
+            <p>Botão inferior — anexa documentos.</p>
+          </div>
+          <div class="info-card">
+            <div class="ic-head"><span class="ic-icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"></circle><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"></path><line x1="19" y1="8" x2="19" y2="14"></line><line x1="22" y1="11" x2="16" y2="11"></line></svg></span> Profissionais</div>
+            <p>Só em empresas — associa profissionais.</p>
+          </div>
+        </div>
+      </div>
+      <div class="device">
+        <div class="mobile-only"><div class="phone"><div class="screen"><img src="a28.jpg" alt="Visualização do cadastro"></div></div></div>
+        <div class="desktop-only"><div class="browser"><div class="browser-bar"><div class="dots"><span></span><span></span><span></span></div><div class="url">Visualização do Cadastro</div></div><div class="frame"><img src="a37.jpg" alt="Visualização do Cadastro"></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4.4 -->
+  <section class="section">
+    <h3><span class="h-num">4.4</span> <span class="h-ico"><svg viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path></svg></span> Edição de Cadastro</h3>
+    <p>Ao <span class="mobile-only inline">tocar</span><span class="desktop-only inline">clicar</span> em <strong>Editar</strong>, abre uma nova janela permitindo atualizar ou corrigir as informações. Depois, <span class="mobile-only inline">toque</span><span class="desktop-only inline">clique</span> em <strong>"Salvar Alterações"</strong>.</p>
+    <div class="callout danger">
+      <span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg></span>
+      <div><span class="label">Restrição importante</span><p>Se o cliente já tem cadastro <strong>associado a pedidos aprovados</strong>, o sistema <strong>não permite alterar</strong> seus dados. Essa restrição existe por segurança e integridade do sistema interno.</p></div>
+    </div>
+  </section>
+
+  <!-- 4.5 -->
+  <section class="section">
+    <div class="showcase row">
+      <div class="device">
+        <div class="mobile-only"><div class="phone"><div class="screen"><img src="a43.jpg" alt="Endereços"></div></div></div>
+        <div class="desktop-only"><div class="browser"><div class="browser-bar"><div class="dots"><span></span><span></span><span></span></div><div class="url">Endereços</div></div><div class="frame"><img src="a24.jpg" alt="Endereços"></div></div></div>
+      </div>
+      <div class="content-side">
+        <h3><span class="h-num">4.5</span> <span class="h-ico"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></span> Endereços</h3>
+        <p>Na tela do cadastro, selecione <strong>Endereço</strong>. Abre a janela de gerenciamento de endereços, com a opção <strong>"Adicionar Endereço"</strong> no canto superior direito.</p>
+        <ol class="steps">
+          <li><p>Ao <span class="mobile-only inline">tocar</span><span class="desktop-only inline">clicar</span> em <strong>"Adicionar"</strong>, o formulário se abre com os campos de endereço.</p></li>
+          <li><p>Em <strong>Pesquisar por CEP</strong>, informe o CEP e use o botão <strong>Pesquisar</strong>. O sistema consulta e preenche automaticamente <strong>bairro, cidade e rua</strong>.</p></li>
+          <li><p>Ajuste ou complete: <strong>Rua, Número, Complemento, Bairro, Cidade e Estado</strong>.</p></li>
+          <li><p>Marque <strong>"O endereço de entrega é o mesmo da fatura?"</strong> para duplicar automaticamente. Senão, preencha o de entrega manualmente.</p></li>
+        </ol>
+        <div class="callout tip">
+          <span class="ico"><svg viewBox="0 0 24 24"><path d="M9 18h6"></path><path d="M10 22h4"></path><path d="M12 2a7 7 0 0 0-4 12.5V17h8v-2.5A7 7 0 0 0 12 2Z"></path></svg></span>
+          <div><span class="label">Dica</span><p>Após cadastrar, a janela mostra os endereços com botões de <strong>Editar</strong> em cada um, para ajustes futuros.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4.6 -->
+  <section class="section">
+    <div class="showcase row reverse">
+      <div class="content-side">
+        <h3><span class="h-num">4.6</span> <span class="h-ico"><svg viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path></svg></span> Arquivos</h3>
+        <p>Em <strong>Arquivos</strong>, anexe todos os documentos relevantes: <strong>RG, Conselho, CNPJ</strong>, entre outros.</p>
+        <p>Ao selecionar <strong>"Enviar Arquivos"</strong>, abre a janela com os campos: <strong>Tipo de Arquivo, Arquivo, Emitido em</strong> e <strong>Expira em</strong>. Preencha conforme as especificações do documento.</p>
+        <div class="info-grid cols-2">
+          <div class="info-card">
+            <div class="ic-head"><span class="ic-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></span> Tipo de Arquivo</div>
+            <p>Categoria do documento: RG, CNPJ, Conselho, etc.</p>
+          </div>
+          <div class="info-card">
+            <div class="ic-head"><span class="ic-icon"><svg viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path></svg></span> Arquivo</div>
+            <p>O documento em si — PDF, imagem ou foto.</p>
+          </div>
+          <div class="info-card">
+            <div class="ic-head"><span class="ic-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg></span> Emitido em</div>
+            <p>Data em que o documento foi emitido.</p>
+          </div>
+          <div class="info-card">
+            <div class="ic-head"><span class="ic-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg></span> Expira em</div>
+            <p>Data de validade do documento, se houver.</p>
+          </div>
+        </div>
+        <div class="callout info">
+          <span class="ico"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+          <div><span class="label">Finalização</span><p>Feito isso, o <strong>cadastro do Profissional está completo</strong> e pronto para uso em orçamentos.</p></div>
+        </div>
+      </div>
+      <div class="device">
+        <div class="mobile-only"><div class="phone"><div class="screen"><img src="a38.jpg" alt="Envio de arquivos"></div></div></div>
+        <div class="desktop-only"><div class="browser"><div class="browser-bar"><div class="dots"><span></span><span></span><span></span></div><div class="url">Arquivos</div></div><div class="frame"><img src="a18.jpg" alt="Arquivos"></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4.7 -->
+  <section class="section">
+    <div class="showcase row">
+      <div class="device">
+        <div class="mobile-only"><div class="phone"><div class="screen"><img src="a45.jpg" alt="Associar profissionais"></div></div></div>
+        <div class="desktop-only"><div class="browser"><div class="browser-bar"><div class="dots"><span></span><span></span><span></span></div><div class="url">Associar Profissionais</div></div><div class="frame"><img src="a13.jpg" alt="Associar Profissionais"></div></div></div>
+      </div>
+      <div class="content-side">
+        <h3><span class="h-num">4.7</span> <span class="h-ico"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg></span> Associação de Profissionais (Empresa)</h3>
+        <p>No cadastro de <strong>Empresa</strong> existe um botão extra: <strong>"Profissionais"</strong>. Ele serve para associar profissionais à empresa quando estes trabalham dentro dela.</p>
+        <ol class="steps">
+          <li><p>Selecione o botão <strong>"Profissionais"</strong> dentro do cadastro da empresa.</p></li>
+          <li><p>No campo <strong>Profissionais</strong>, uma lista suspensa com barra de pesquisa aparece.</p></li>
+          <li><p>Digite o nome do profissional e selecione-o.</p></li>
+          <li><p><span class="mobile-only inline">Toque</span><span class="desktop-only inline">Clique</span> em <strong>"Associar"</strong> para registrar o vínculo.</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+</article>
+
+<!-- ============================================================ Capítulo 5 ============================================================ -->
+<article class="chapter" id="cap-5">
+  <header class="chapter-head">
+    <h2><span class="ch-num-inline">05</span> Janela de Pedido</h2>
+    <p class="intro">Onde todos os orçamentos ganham vida. Filtre, visualize detalhes, edite, associe pacientes e anexe arquivos para acompanhar cada pedido.</p>
+  </header>
+
+  <!-- 5.1 -->
+  <section class="section">
+    <div class="showcase row">
+      <div class="device">
+        <div class="mobile-only"><div class="phone"><div class="screen"><img src="a33.jpg" alt="Lista de pedidos"></div></div></div>
+        <div class="desktop-only"><div class="browser"><div class="browser-bar"><div class="dots"><span></span><span></span><span></span></div><div class="url">Listagem de Pedidos</div></div><div class="frame"><img src="a20.jpg" alt="Listagem de Pedidos"></div></div></div>
+      </div>
+      <div class="content-side">
+        <h3><span class="h-num">5.1</span> <span class="h-ico"><svg viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"></rect><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><path d="M12 11h4"></path><path d="M12 16h4"></path><path d="M8 11h.01"></path><path d="M8 16h.01"></path></svg></span> Listagem de Pedidos</h3>
+        <p>Na Home, selecione o botão <strong>"Pedido"</strong>. Abre uma nova tela com todos os pedidos já orçados.</p>
+        <h4>Elementos da tela</h4>
+        <div class="info-grid cols-2">
+          <div class="info-card">
+            <div class="ic-head"><span class="ic-icon"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg></span> Status</div>
+            <p>Filtra pedidos pelo status desejado.</p>
+          </div>
+          <div class="info-card">
+            <div class="ic-head"><span class="ic-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></span> Pesquisa</div>
+            <p>Localiza pedidos pelo nome do cliente.</p>
+          </div>
+          <div class="info-card">
+            <div class="ic-head"><span class="ic-icon"><svg viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg></span> Ícone de Olho</div>
+            <p>Mostra ou oculta colunas da tabela.</p>
+          </div>
+          <div class="info-card">
+            <div class="ic-head"><span class="ic-icon"><svg viewBox="0 0 24 24"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg></span> Por Página</div>
+            <p>Define quantas linhas aparecem na tabela.</p>
+          </div>
+        </div>
+        <h4>Colunas da tabela</h4>
+        <div class="fields">
+          <span class="field-chip">ID</span>
+          <span class="field-chip">Nome</span>
+          <span class="field-chip">Empresa</span>
+          <span class="field-chip">WhatsApp</span>
+          <span class="field-chip">Criação</span>
+          <span class="field-chip">Total</span>
+          <span class="field-chip">Status</span>
+          <span class="field-chip">Ações</span>
+        </div>
+        <h4>Status possíveis</h4>
+        <div class="fields">
+          <span class="status-pill info">Orçamento Aprovado</span>
+          <span class="status-pill info">Conferência Aprovada</span>
+          <span class="status-pill warn">Financeiro Aprovado</span>
+          <span class="status-pill">Pedido Aprovado</span>
+          <span class="status-pill">Código de Rastreio</span>
+        </div>
+        <div class="callout info">
+          <span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg></span>
+          <div><span class="label">Ações por status</span><p>Para pedidos na etapa de <strong>Orçamento</strong>, as ações disponíveis são: <strong>Detalhes, Editar, Associar Pacientes, Arquivos, Processar</strong> e <strong>Recusar</strong>.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5.2 -->
+  <section class="section">
+    <div class="showcase row reverse">
+      <div class="content-side">
+        <h3><span class="h-num">5.2</span> <span class="h-ico"><svg viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg></span> Detalhes do Pedido</h3>
+        <p>Ao <span class="mobile-only inline">tocar</span><span class="desktop-only inline">clicar</span> em <strong>"Detalhes"</strong>, o sistema exibe uma <strong>tela lateral</strong> com diversas informações:</p>
+        <div class="info-grid cols-3">
+          <div class="info-card">
+            <span class="ic-tag">Identificação</span>
+            <p><strong>Número do Pedido</strong> — ID único.</p>
+          </div>
+          <div class="info-card">
+            <span class="ic-tag">Estado</span>
+            <p><strong>Status</strong> — situação atual.</p>
+          </div>
+          <div class="info-card">
+            <span class="ic-tag">Tempo</span>
+            <p><strong>Data e atualização</strong>.</p>
+          </div>
+          <div class="info-card">
+            <span class="ic-tag">Cliente</span>
+            <p>Nome, CPF/CNPJ e WhatsApp.</p>
+          </div>
+          <div class="info-card">
+            <span class="ic-tag">Logística</span>
+            <p>Endereço de entrega e profissional.</p>
+          </div>
+          <div class="info-card">
+            <span class="ic-tag">Conteúdo</span>
+            <p><strong>Descritivo do Pedido</strong>.</p>
+          </div>
+        </div>
+
+        <div class="callout warn">
+          <span class="ico"><svg viewBox="0 0 24 24"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg></span>
+          <div><span class="label">Verificação de erros</span><p>O sistema verifica o pedido e, se houver inconsistências, exibe aqui a <strong>lista exata do que precisa ser corrigido</strong>.</p></div>
+        </div>
+        <h4>Quando estiver em <span class="term" tabindex="0">Código de Rastreio<span class="tip">Etapa final do pedido — quando já foi despachado pela transportadora.</span></span></h4>
+        <div class="info-grid cols-2">
+          <div class="info-card">
+            <div class="ic-head"><span class="ic-icon"><svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></span> Link de Rastreio</div>
+            <p>Redireciona para o site da transportadora.</p>
+          </div>
+          <div class="info-card">
+            <div class="ic-head"><span class="ic-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg></span> Código</div>
+            <p>Código gerado pela transportadora.</p>
+          </div>
+          <div class="info-card">
+            <div class="ic-head"><span class="ic-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></span> <span class="term" tabindex="0">Nota Fiscal<span class="tip">Documento fiscal que comprova a venda, emitido pela empresa.</span></span></div>
+            <p>Comprovante fiscal do pedido.</p>
+          </div>
+          <div class="info-card">
+            <div class="ic-head"><span class="ic-icon"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg></span> Enviado ao WhatsApp?</div>
+            <p>Indica se o rastreio já foi enviado ao cliente.</p>
+          </div>
+        </div>
+      </div>
+      <div class="device">
+        <div class="mobile-only"><div class="phone"><div class="screen"><img src="a40.jpg" alt="Detalhes do pedido"></div></div></div>
+        <div class="desktop-only"><div class="browser"><div class="browser-bar"><div class="dots"><span></span><span></span><span></span></div><div class="url">Detalhes do Pedido</div></div><div class="frame"><img src="a15.jpg" alt="Detalhes do Pedido"></div></div></div>
+      </div>
+    </div>
+
+    <div class="callout tip">
+      <span class="ico"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></span>
+      <div><span class="label">Bônus</span><p>Há a opção de <strong>gerar um PDF com o resumo do pedido</strong>, pronto para envio.</p></div>
+    </div>
+  </section>
+
+  <!-- 5.3 -->
+  <section class="section">
+    <h3><span class="h-num">5.3</span> <span class="h-ico"><svg viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path></svg></span> Edição do Pedido</h3>
+    <p>Ao <span class="mobile-only inline">tocar</span><span class="desktop-only inline">clicar</span> em <strong>"Editar"</strong>, o sistema redireciona para uma tela <strong>semelhante à de criação do orçamento</strong>, onde você faz as alterações necessárias.</p>
+  </section>
+
+  <!-- 5.4 -->
+  <section class="section">
+    <div class="showcase row">
+      <div class="device">
+        <div class="mobile-only"><div class="phone"><div class="screen"><img src="a26.jpg" alt="Cadastro de paciente"></div></div></div>
+        <div class="desktop-only"><div class="browser"><div class="browser-bar"><div class="dots"><span></span><span></span><span></span></div><div class="url">Cadastrar Paciente</div></div><div class="frame"><img src="a14.jpg" alt="Cadastrar Paciente"></div></div></div>
+      </div>
+      <div class="content-side">
+        <h3><span class="h-num">5.4</span> <span class="h-ico"><svg viewBox="0 0 24 24"><path d="M11 2v2"></path><path d="M5 2v2"></path><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"></path><path d="M8 15a6 6 0 0 0 12 0v-3"></path><circle cx="20" cy="10" r="2"></circle></svg></span> Associação de Pacientes</h3>
+        <p>Ao selecionar <strong>"Associar Pacientes"</strong>, abre uma nova janela. Esta etapa é fundamental: <strong>determinados produtos exigem a vinculação correta de um paciente</strong> para que o processo avance.</p>
+        <div class="tabs">
+          <input type="radio" name="pac-tab" id="pac-auto" class="ctrl" checked="">
+          <input type="radio" name="pac-tab" id="pac-manual" class="ctrl">
+          <div class="tabs-head">
+            <label for="pac-auto"><svg class="ico-inline" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path></svg>Automática</label>
+            <label for="pac-manual"><svg class="ico-inline" viewBox="0 0 24 24"><path d="M9 11.5V6a2 2 0 0 1 4 0v4.5"></path><path d="M13 10V4.5a2 2 0 0 1 4 0V12"></path><path d="M17 11.5a2 2 0 0 1 4 0V15a7 7 0 0 1-7 7h-1.5a7 7 0 0 1-6-3.4l-2.3-3.8a2 2 0 0 1 3.3-2.2L9 14"></path></svg>Manual</label>
+          </div>
+          <section class="tabs-panel">
+            <h4>Cadastro de paciente</h4>
+            <p>Cadastre um paciente pelo botão indicado. O formulário pede apenas o essencial:</p>
+            <div class="fields">
+              <span class="field-chip required">Nome</span>
+              <span class="field-chip required">Sobrenome</span>
+              <span class="field-chip required">Gênero</span>
+              <span class="field-chip required">Nascimento</span>
+              <span class="field-chip required">RG</span>
+              <span class="field-chip required">CPF</span>
+              <span class="field-chip required">Estado Emissor</span>
+            </div>
+            <h4>Associação automática</h4>
+            <p>Use a barra de pesquisa para localizar o paciente pelo nome. Ao selecioná-lo, o sistema o vincula diretamente ao produto.</p>
+          </section>
+          <section class="tabs-panel">
+            <h4>Associação manual</h4>
+            <p>Selecione o botão <strong>"Nova Associação"</strong>. Aparece uma janela com os campos:</p>
+            <div class="fields">
+              <span class="field-chip required">Produto</span>
+              <span class="field-chip required">Quantidade</span>
+              <span class="field-chip required">Paciente</span>
+            </div>
+            <p>Escolha o produto, indique a quantidade atribuída e selecione o paciente. <span class="mobile-only inline">Toque</span><span class="desktop-only inline">Clique</span> em <strong>Salvar</strong> para registrar.</p>
+          </section>
+        </div>
+        <div class="callout warn">
+          <span class="ico"><svg viewBox="0 0 24 24"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg></span>
+          <div><span class="label">Atenção</span><p>Alguns produtos permitem <strong>apenas um paciente por unidade</strong>. Se houver dois itens idênticos, podem ser necessários <strong>dois pacientes distintos</strong>.</p></div>
+        </div>
+        <div class="callout danger">
+          <span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg></span>
+          <div><span class="label">Regra de avanço</span><p>O sistema <strong>não permite avançar o pedido</strong> enquanto houver produtos sem associação de paciente.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <h4>Indicador visual do botão "Salvar Associação"</h4>
+    <div class="status-grid">
+      <div class="status-mini active">
+        <span class="sm-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg></span>
+        <span class="sm-label">Cor viva</span>
+        <p>Ainda existem produtos pendentes de associação.</p>
+      </div>
+      <div class="status-mini">
+        <span class="sm-ico"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+        <span class="sm-label">Opaco</span>
+        <p>Todas as associações foram concluídas corretamente.</p>
+      </div>
+    </div>
+
+    <div class="callout info">
+      <span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg></span>
+      <div><span class="label">Receita médica</span><p>É possível gerar a receita correspondente para envio ao cliente assinar (digital ou presencialmente). <strong>Importante:</strong> para <span class="term" tabindex="0">medicamentos controlados<span class="tip">Medicamentos cuja venda exige receita médica especial — regulamentados pela ANVISA.</span></span>, a receita deve obrigatoriamente ser fornecida pelo próprio cliente, conforme exigências legais.</p></div>
+    </div>
+  </section>
+
+  <!-- 5.5 -->
+  <section class="section">
+    <div class="showcase row reverse">
+      <div class="content-side">
+        <h3><span class="h-num">5.5</span> <span class="h-ico"><svg viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path></svg></span> Arquivos do Pedido</h3>
+        <p>Ao selecionar <strong>"Arquivos"</strong> na coluna Ações, é possível anexar documentos relacionados ao cliente — como <strong>receitas geradas pelo sistema</strong> e assinadas pelo cliente, ou <strong>receitas enviadas diretamente pelo próprio cliente</strong>.</p>
+        <p>Esses documentos são posteriormente avaliados pela equipe interna, que verifica se estão de acordo com os requisitos. A interface é <strong>semelhante à da seção Arquivos do cadastro de cliente</strong>.</p>
+        <div class="callout tip">
+          <span class="ico"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg></span>
+          <div><span class="label">Resumo</span><p>Mesmos campos da seção 4.6: <strong>Tipo, Arquivo, Emitido em</strong> e <strong>Expira em</strong>.</p></div>
+        </div>
+      </div>
+      <div class="device">
+        <div class="mobile-only"><div class="phone"><div class="screen"><img src="a27.jpg" alt="Arquivos do pedido"></div></div></div>
+        <div class="desktop-only"><div class="browser"><div class="browser-bar"><div class="dots"><span></span><span></span><span></span></div><div class="url">Arquivos do Pedido</div></div><div class="frame"><img src="a25.jpg" alt="Arquivos do Pedido"></div></div></div>
+      </div>
+    </div>
+  </section>
+</article>
+
+<!-- ============================================================ Capítulo 6 ============================================================ -->
+<article class="chapter" id="cap-6">
+  <header class="chapter-head">
+    <h2><span class="ch-num-inline">06</span> Janela de Produto</h2>
+    <p class="intro">Consulte o catálogo de produtos das duas empresas, com disponibilidade, preço e código — tudo em modo visualização.</p>
+  </header>
+
+  <!-- 6.1 -->
+  <section class="section">
+    <div class="showcase row">
+      <div class="device">
+        <div class="mobile-only"><div class="phone"><div class="screen"><img src="a17.jpg" alt="Seleção de empresa"></div></div></div>
+        <div class="desktop-only"><div class="browser"><div class="browser-bar"><div class="dots"><span></span><span></span><span></span></div><div class="url">Seleção da Empresa</div></div><div class="frame"><img src="a35.jpg" alt="Seleção da Empresa"></div></div></div>
+      </div>
+      <div class="content-side">
+        <h3><span class="h-num">6.1</span> <span class="h-ico"><svg viewBox="0 0 24 24"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"></path><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"></path><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"></path><path d="M10 6h4"></path><path d="M10 10h4"></path><path d="M10 14h4"></path></svg></span> Seleção da Empresa</h3>
+        <p>Ao selecionar <strong>"Produto"</strong> na Home, abre uma nova janela com as opções <strong>PHD</strong>, <strong>WIVAMED</strong> e <strong>Pharmaceutical</strong>. Como cada empresa comercializa produtos distintos, escolha a correspondente aos itens que deseja consultar.</p>
+        <div class="status-grid cols-3">
+          <div class="status-mini active">
+            <span class="sm-ico"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></span>
+            <span class="sm-label">PHD</span>
+            <p>Catálogo PHD do Brasil.</p>
+          </div>
+          <div class="status-mini active">
+            <span class="sm-ico"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></span>
+            <span class="sm-label">WIVAMED</span>
+            <p>Catálogo WIVAMED.</p>
+          </div>
+          <div class="status-mini active">
+            <span class="sm-ico"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg></span>
+            <span class="sm-label">Pharmaceutical</span>
+            <p>Catálogo Pharmaceutical.</p>
+          </div>
+        </div>
+        <div class="callout info">
+          <span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg></span>
+          <div><span class="label">Interface única</span><p>A tela de consulta é <strong>idêntica</strong> para as três empresas.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6.2 -->
+  <section class="section">
+    <div class="showcase row reverse">
+      <div class="content-side">
+        <h3><span class="h-num">6.2</span> <span class="h-ico"><svg viewBox="0 0 24 24"><path d="m7.5 4.27 9 5.15"></path><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path><path d="m3.3 7 8.7 5 8.7-5"></path><path d="M12 22V12"></path></svg></span> Consulta de Produtos</h3>
+        <p>Após a seleção, o sistema mostra a tela de consulta. Pesquise pelo <strong>nome</strong> ou pelo <strong>código</strong> do produto.</p>
+        <h4>Informações exibidas</h4>
+        <div class="fields">
+          <span class="field-chip">ID do produto</span>
+          <span class="field-chip">Código</span>
+          <span class="field-chip">Descrição</span>
+          <span class="field-chip">Status</span>
+          <span class="field-chip">Grupo</span>
+          <span class="field-chip">Qtd. em estoque</span>
+          <span class="field-chip">Preço</span>
+        </div>
+
+        <h4>Status do produto</h4>
+        <div class="status-grid">
+          <div class="status-mini active">
+            <span class="sm-ico"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+            <span class="sm-label">Ativo</span>
+            <p>Disponível em estoque.</p>
+          </div>
+          <div class="status-mini inactive">
+            <span class="sm-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg></span>
+            <span class="sm-label">Inativo</span>
+            <p>Sem estoque no momento.</p>
+          </div>
+        </div>
+
+        <div class="callout info">
+          <span class="ico"><svg viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg></span>
+          <div><span class="label">Apenas visualização</span><p>Esta janela <strong>não permite alterações</strong>. O objetivo é consultar disponibilidade e preço antes da venda.</p></div>
+        </div>
+      </div>
+      <div class="device">
+        <div class="mobile-only"><div class="phone"><div class="screen"><img src="a41.jpg" alt="Consulta de produtos"></div></div></div>
+        <div class="desktop-only"><div class="browser"><div class="browser-bar"><div class="dots"><span></span><span></span><span></span></div><div class="url">Consulta de Produtos</div></div><div class="frame"><img src="a46.jpg" alt="Consulta de Produtos"></div></div></div>
+      </div>
+    </div>
+  </section>
+</article>
+
+<!-- ============================================================ Footer ============================================================ -->
+<footer class="footer">
+  <img src="a0.svg" alt="PHD">
+  <p>Manual oficial do App Sales — produzido para a equipe de vendedores PHD &amp; WIVAMED.</p>
+  <p class="small">Versão 1.0 · Atualizado em maio de 2026</p>
+</footer>
+
+<!-- ============================================================ Floating ============================================================ -->
+<a href="#topo" class="back-top" title="Voltar ao topo" aria-label="Voltar ao topo">
+  <svg viewBox="0 0 24 24"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+</a>
+
+<nav class="bottomnav" aria-label="Navegação rápida do manual">
+  <a href="#topo" class="active">
+    <svg viewBox="0 0 24 24"><path d="M3 9.5 12 2l9 7.5"></path><path d="M5 9v11a1 1 0 0 0 1 1h4v-7h4v7h4a1 1 0 0 0 1-1V9"></path></svg>
+    <span class="txt">Home</span>
+  </a>
+  <a href="#cap-3">
+    <svg viewBox="0 0 24 24"><path d="M13 16H8"></path><path d="M14 8H8"></path><path d="M16 12H8"></path><path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z"></path></svg>
+    <span class="txt">Orçamento</span>
+  </a>
+  <a href="#cap-5">
+    <svg viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"></rect><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><path d="M12 11h4"></path><path d="M12 16h4"></path><path d="M8 11h.01"></path><path d="M8 16h.01"></path></svg>
+    <span class="txt">Pedidos</span>
+  </a>
+</nav>
+
+
+
+<script>(function(){function tip(t){var d=document.getElementById('pf-tip')||document.body.appendChild(Object.assign(document.createElement('div'),{id:'pf-tip'}));d.setAttribute('role','status');d.textContent=t;d.style.cssText='position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#111;color:#fff;font:400 15px/1.35 system-ui,sans-serif;padding:10px 16px;z-index:2147483647;max-width:86vw;text-align:center';clearTimeout(d.t);d.t=setTimeout(function(){d.remove()},2200)}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');e.preventDefault();if(h.charAt(0)==='#'){if(h.length<2){scrollTo({top:0,behavior:'smooth'});return}var t=document.getElementById(decodeURIComponent(h.slice(1)));if(t)t.scrollIntoView({behavior:'smooth'})}else tip('Link externo desativado nesta demonstração')},true)})()</script></body></html>
