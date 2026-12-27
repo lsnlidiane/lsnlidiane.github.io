@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head><meta name="robots" content="noindex"><meta name="robots" content="noindex">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LiDesigner, demonstração</title>
+<meta name="description" content="LiDesigner — anotações, calendário, tarefas, bases e revisões em um só lugar, com sincronização Google Agenda e Tarefas.">
+<meta name="application-name" content="LiDesigner">
+<meta name="apple-mobile-web-app-title" content="LiDesigner">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#ffffff">
+<script>
+window.APP_CONFIG={};
+var demoLS=(function(){var m={};return{getItem:function(k){return k in m?m[k]:null},setItem:function(k,v){m[k]=String(v)},removeItem:function(k){delete m[k]},key:function(i){return Object.keys(m)[i]||null},clear:function(){m={}},get length(){return Object.keys(m).length}}})();
+(function(){
+var n0=new Date(),p=function(n){return String(n).padStart(2,'0')},day=function(n){var d=new Date(n0);d.setDate(d.getDate()+n);return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())},iso=n0.toISOString(),c=0,id=function(x){return x+'-demo-'+(++c)};
+var cal=[['cal-trab','Trabalho','azul'],['cal-est','Faculdade','roxo'],['cal-pes','Pessoal','verde']].map(function(a){return{id:a[0],name:a[1],title:a[1],color:a[2]}});
+var ev=function(t,d,a,b,k){return{id:id('evt'),title:t,startAt:day(d)+'T'+a,endAt:day(d)+'T'+b,allDay:false,calendarId:k,tags:[],reminders:[],createdAt:iso,updatedAt:iso}};
+var events=[ev('Reunião de briefing',0,'10:00','11:00','cal-trab'),ev('Aula de Tipografia',0,'19:30','21:00','cal-est'),ev('Aprovação das artes',1,'14:00','15:00','cal-trab'),ev('Pilates',1,'18:30','19:30','cal-pes'),ev('Sessão de fotos do produto',2,'09:00','12:00','cal-trab'),ev('Almoço em família',4,'12:30','15:00','cal-pes'),ev('Prova de História da Arte',6,'19:00','21:00','cal-est'),ev('Entrega da campanha',8,'16:00','17:00','cal-trab'),ev('Aula de Tipografia',7,'19:30','21:00','cal-est'),ev('Revisão do estande',-2,'10:00','11:30','cal-trab'),ev('Dentista',-3,'08:30','09:30','cal-pes')].concat([-24,-21,-17,-14,-10,-7,10,14,17,21].map(function(d,i){return ev(['Reunião de equipe','Aula de Tipografia','Planejamento do mês','Visita à gráfica','Feira de arte'][i%5],d,'10:00','11:00',['cal-trab','cal-est','cal-pes'][i%3])}));
+var tk=function(t,d,k,x){return Object.assign({id:id('tar'),parentId:null,title:t,notes:'',due:d==null?null:day(d),time:null,status:k==='concluido'?'completed':'needsAction',done:k==='concluido',kanban:k,listId:'l1',reminders:[],tags:[],createdAt:iso,updatedAt:iso},x||{})};
+var tasks=[tk('Fechar o arquivo do banner vertical',0,'em_andamento'),tk('Enviar orçamento de impressão',0,'a_fazer'),tk('Escolher as fontes do cardápio',1,'a_fazer'),tk('Resumo do capítulo 3',2,'a_fazer',{listId:'l2'}),tk('Separar referências de cor',3,'em_andamento'),tk('Comprar presente de aniversário',5,'a_fazer',{listId:'l3'}),tk('Exportar stories da semana',-1,'concluido'),tk('Organizar a biblioteca de imagens',-1,'concluido')];
+var B=function(l){return l.map(function(b){return{id:id('b'),type:b[0],text:b[1],checked:!!b[2]}})};
+var it=function(t,ic,base,st,blocks,d,tags,x){return Object.assign({id:id('pag'),baseId:base,parentId:null,title:t,icon:ic,cover:null,body:'',blocks:B(blocks),props:{},status:st,date:d==null?null:day(d),tags:tags||[],pinned:false,smallText:false,width:'normal',createdAt:iso,updatedAt:iso},x||{})};
+var items=[
+it('Campanha Café Aurora','☕',1,'em_andamento',[['h2','Objetivo'],['text','Lançar a linha de cafés especiais com uma identidade que funcione na embalagem, no feed e na vitrine.'],['h2','Etapas'],['todo','Painel de referências',1],['todo','Paleta e tipografia',1],['todo','Três propostas de embalagem'],['todo','Desdobramento para redes sociais'],['h2','Notas'],['bullet','Usar como base o [[Guia de cores]]'],['bullet','Conferir os formatos em [[Checklist de fechamento]]']],8,['design','marca'],{pinned:true}),
+it('Identidade Flor de Sal','🌿',1,'a_fazer',[['h2','Ideia'],['text','Restaurante pequeno, cardápio que muda toda semana. A marca precisa ser simples de aplicar.'],['bullet','Partir do [[Guia de cores]]']],15,['design']),
+it('Site da Oficina Norte','🔧',1,'concluido',[['text','Página única com serviços, fotos e contato.'],['bullet','Seguiu a [[Checklist de fechamento]]']],-6,['web']),
+it('Guia de cores','🎨',2,'sem_status',[['h2','Contraste primeiro'],['text','Testar a cor no texto antes de testar no fundo.'],['quote','Uma cor de destaque por peça. Duas já competem.'],['bullet','Ver também [[Tipografia: serifas]]']],null,['design']),
+it('Checklist de fechamento','✅',2,'sem_status',[['todo','Sangria de 3 mm',1],['todo','Imagens em 300 dpi',1],['todo','Cores em CMYK'],['todo','Textos em curvas'],['todo','Prova impressa']],null,['impressos']),
+it('Tipografia: serifas','🔤',2,'sem_status',[['h2','Resumo da aula'],['bullet','Humanistas: traço inspirado na caligrafia'],['bullet','Transicionais: mais contraste'],['bullet','Modernas: contraste extremo e serifa fina'],['text','Aplicar no projeto [[Identidade Flor de Sal]]']],null,['estudos']),
+it('Ideias soltas','💡',2,'sem_status',[['bullet','Série de pôsteres com frases da avó'],['bullet','Papel reciclado para o cartão da [[Campanha Café Aurora]]']],null,['ideias'])];
+var S={version:2,exportedAt:null,bases:[{id:1,name:'Projetos',color:'#337EA9',icon:null,properties:[],views:[],templates:[]},{id:2,name:'Notas',color:'#787774',icon:null,properties:[],views:[],templates:[]}],items:items,relations:[],boards:[],settings:{},reviews:{sets:[],cards:[],attempts:[],topics:[]},inbox:[{id:id('cx'),text:'Ver a exposição de cartazes no fim de semana',tags:[],createdAt:iso,updatedAt:iso,deletedAt:null}],calendars:cal,events:events,taskLists:[{id:'l1',title:'Trabalho'},{id:'l2',title:'Faculdade'},{id:'l3',title:'Casa'}],tasks:tasks,
+books:[['Dom Casmurro','Machado de Assis',256,120,'lendo'],['Memórias Póstumas de Brás Cubas','Machado de Assis',368,368,'lido',5],['O Cortiço','Aluísio Azevedo',312,312,'lido',4],['Iracema','José de Alencar',160,0,'quero']].map(function(b){return{id:id('liv'),title:b[0],authors:[b[1]],pages:b[2],page:b[3],st:b[4],rating:b[5]||0,startedAt:day(-20),finishedAt:b[4]==='lido'?day(-30):null,createdAt:iso,updatedAt:iso,deletedAt:null}})};
+demoLS.setItem('calendario-anotacoes-publico-v1:guest',JSON.stringify(S));
+var m=day(0).slice(0,7),T=Math.max(1,n0.getDate()),dd=function(n){return m+'-'+p(Math.max(1,Math.min(T,n)))},tx=function(o,de,v,d,cat,nat){return{id:id('mov'),kind:'tx',dir:o,amount:v,desc:de,date:dd(d),cat:'cat-'+cat,acc:'conta-demo',nature:o==='out'?(nat||'variavel'):null,person:null,paid:true,updatedAt:iso,deletedAt:null}};
+var C=[['🛒','Mercado','out',1],['🍽️','Restaurante','out',2],['🏠','Moradia','out',3],['🚌','Transporte','out',4],['🎓','Estudos','out',6],['📺','Assinaturas','out',1],['🎉','Lazer','out',3],['📦','Outros','out',0],['💼','Salário','in',1],['🎨','Freelas','in',2]].map(function(x,i){return{id:'cat-'+x[1].toLowerCase().normalize('NFD').replace(/[^a-z]/g,''),kind:'cat',emoji:x[0],name:x[1],dir:x[2],c:x[3],limit:0,n:i,updatedAt:iso}});
+demoLS.setItem('lidesigner-fin:guest',JSON.stringify(C.concat([{id:'conta-demo',kind:'acc',name:'Conta de exemplo',type:'corrente',start:50000,updatedAt:iso},{id:'meta-demo',kind:'goal',emoji:'✈️',name:'Viagem',target:300000,saved:120000,due:null,updatedAt:iso},tx('in','Salário de exemplo',300000,5,'salario'),tx('in','Freela de cardápio',45000,12,'freelas'),tx('out','Aluguel',90000,6,'moradia','fixa'),tx('out','Mercado da semana',21540,8,'mercado'),tx('out','Bilhete único',12000,9,'transporte'),tx('out','Curso de ilustração',8990,14,'estudos'),tx('out','Cinema',6400,18,'lazer'),tx('out','Mercado da semana',18730,20,'mercado')])));
+})();
+</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="app.css">
+<style>[data-nav=cofre],[data-nav=noticias],[data-v=cofre],[data-v=noticias],#cloud-slot,[data-a=book-scan]{display:none!important}</style></head>
+<body>
+<div id="app">
+<aside id="sidebar" aria-label="Navegação"></aside><div id="scrim" data-a="side-close"></div>
+<div id="shell"><header id="topbar"></header><main id="main"></main><nav id="bottomnav" aria-label="Principal"></nav></div>
+</div>
+<div id="mobar" role="toolbar" aria-label="Formatação"></div>
+<div id="mscrim"></div><div id="menu" hidden></div>
+<div id="modal-root"></div><div id="sheet-root"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="core.js"></script>
+<script src="ui.js"></script>
+<script src="editor.js"></script>
+<script src="views.js"></script>
+<script src="fin.js"></script>
+<script src="cofre.js"></script>
+<script src="news.js"></script>
+<script src="livros.js"></script>
+<script>
+/* Início do app */
+(function(){
+ try{if(localStorage.getItem('ld-side'))document.body.classList.add('side-closed')}catch(e){}
+ applyTombstones();
+ /* cópia do que existia antes da versão nova, feita uma única vez */
+ Backups.daily('antes-da-versao-nova').then(function(){return Backups.daily()});
+ var auth=/access_token=|error=/.test(location.hash)||/[?&]code=/.test(location.search);
+ if(!readHash()){restoreNav();if(!auth)history.replaceState(null,'',location.pathname+location.search+hashOf())}
+ Fin.load();readPlace();render();landPlace();
+ if(window.matchMedia)matchMedia('(prefers-color-scheme: dark)').addEventListener('change',function(){if(S.settings.colorMode==='sistema')render()});
+ var wide=isMob();addEventListener('resize',function(){if(isMob()!==wide){wide=isMob();render()}});
+ /* virada do dia com o app aberto */
+ var day=todayStr();setInterval(function(){if(todayStr()!==day){day=todayStr();UI.pick=day;Backups.daily();if(!busy())render()}},60000);
+ /* notificação abre direto no item; os dados da conta podem chegar depois */
+ var p=new URLSearchParams(location.search),pg=p.get('page'),ac=p.get('acao'),tk=p.get('task'),ev=p.get('event'),n=0;
+ if(pg||tk||ev)(function tryOpen(){var ok=false;if(pg&&itemById(pg)){openPage(pg);ok=true}else if(tk&&ac){ok=taskFromAlert(tk,ac)}else if(tk&&taskById(tk)){go('tarefas');taskForm(taskById(tk));ok=true}else if(ev&&eventById(ev)){go('calendario');eventForm(eventById(ev));ok=true}
+  if(ok||++n>8)history.replaceState(null,'',location.pathname+hashOf());else setTimeout(tryOpen,1000)})();
+})();
+</script>
+</body>
+</html>
