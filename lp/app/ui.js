@@ -4,7 +4,6 @@ const UI={view:'inicio',pageId:null,boardId:null,baseId:null,theme:null,cal:new 
 const VIEWS={},AFTER={},A={};
 const isMob=()=>innerWidth<=900,coarse=()=>matchMedia('(pointer:coarse)').matches;
 const NOW=()=>new Date().toISOString();
-Object.assign(ICON_PATHS,{chevD:'M6 9l6 6 6-6',wallet:'M3 7a2 2 0 0 1 2-2h13v4M3 7v11a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1V10a1 1 0 0 0-1-1H5a2 2 0 0 1-2-2M17 14.5h.01',undo:'M9 14L4 9l5-5M4 9h10a6 6 0 0 1 0 12h-3',up:'M12 19V5M5 12l7-7 7 7',down:'M12 5v14M19 12l-7 7-7-7',scan:'M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M8 8.5v7M11 8.5v7M13.5 8.5v7M16 8.5v7',lock:'M6 11h12a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-8a1 1 0 0 1 1-1zM8 11V7.5a4 4 0 0 1 8 0V11M12 15v2',cloud:'M7 18a4.5 4.5 0 0 1-.4-9A6 6 0 0 1 18.3 10 3.8 3.8 0 0 1 17.5 18z',shield:'M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6zM9 12l2 2 4-4',card:'M3 6h18v12H3zM3 10h18M7 15h3',goal:'M5 21V4M5 4h12l-2 4 2 4H5'});
 
 /* ---------- avisos ---------- */
 function toast(msg,undo){const t=$('#toast');if(!t)return;t.innerHTML='<span>'+esc(msg)+'</span>'+(undo?'<button>Desfazer</button>':'');
@@ -13,10 +12,10 @@ function toast(msg,undo){const t=$('#toast');if(!t)return;t.innerHTML='<span>'+e
 
 /* ---------- menu (vira folha no celular) ---------- */
 let menuItems=[],menuOpts={};
-function closeMenu(){const m=$('#menu');if(!m||m.hidden)return;m.hidden=true;m.className='';m.innerHTML='';m.removeAttribute('style');document.body.classList.remove('menu-sheet');const f=menuOpts.onClose;menuOpts={};if(f)f()}
+function closeMenu(swap){const m=$('#menu');if(!m||m.hidden)return;if(!swap){const g=m.cloneNode(true),t=m.scrollTop;g.removeAttribute('id');g.className='mgo'+(m.classList.contains('sheet')?' sheet':'');g.setAttribute('aria-hidden','true');g.inert=true;g.querySelectorAll('[id]').forEach(x=>x.removeAttribute('id'));m.after(g);g.scrollTop=t;setTimeout(()=>g.remove(),180)}m.hidden=true;m.className='';m.innerHTML='';m.removeAttribute('style');document.body.classList.remove('menu-sheet');const f=menuOpts.onClose;menuOpts={};if(f)f()}
 function menuHtml(items){menuItems=items.filter(Boolean);return menuItems.map((x,i)=>x==='-'?'<div class="ms"></div>':x.head?'<div class="mh">'+esc(x.head)+'</div>':x.html?x.html:
  '<button class="mi'+(x.dan?' dan':'')+(x.on?' on':'')+'" data-mi="'+i+'">'+(x.pi!==undefined?'<span class="pi">'+pageIcon(x.pi)+'</span>':x.dot?'<i class="dot" style="background:'+x.dot+'"></i>':x.icon?icon(x.icon):'')+'<span class="t trunc">'+(x.lh||esc(x.t))+(x.sub?'<small class="trunc">'+esc(x.sub)+'</small>':'')+'</span>'+(x.k?'<span class="k">'+esc(x.k)+'</span>':'')+(x.ck?icon('check','ckm'):'')+'</button>').join('')}
-function openMenu(at,items,opts){if(at&&at.getBoundingClientRect){const q=at.getBoundingClientRect(),z={left:q.left,right:q.right,top:q.top,bottom:q.bottom};at={getBoundingClientRect:()=>z}}closeMenu();opts=opts||{};menuOpts=opts;const m=$('#menu');
+function openMenu(at,items,opts){if(at&&at.getBoundingClientRect){const q=at.getBoundingClientRect(),z={left:q.left,right:q.right,top:q.top,bottom:q.bottom};at={getBoundingClientRect:()=>z}}closeMenu(true);opts=opts||{};menuOpts=opts;const m=$('#menu');
  m.innerHTML=typeof items==='string'?items:menuHtml(items);m.hidden=false;
  if(isMob()&&opts.sheet!==false){m.className='sheet';document.body.classList.add('menu-sheet');if(opts.onOpen)opts.onOpen(m);return m}
  if(opts.w)m.style.width=opts.w+'px';placeMenu(at,opts);if(opts.onOpen)opts.onOpen(m);
@@ -35,7 +34,7 @@ function pickMenu(at,getItems,opts){opts=opts||{};const html='<div style="paddin
 
 /* ---------- janelas ---------- */
 let dlgOpts=null;
-function closeDialog(){const o=$('#modal-root .ov');if(!o||o.classList.contains('bye'))return;const f=dlgOpts&&dlgOpts.onClose;dlgOpts=null;o.classList.add('bye');setTimeout(()=>o.remove(),150);if(f)f()}
+function closeDialog(){const o=$('#modal-root .ov');if(!o||o.classList.contains('bye'))return;const f=dlgOpts&&dlgOpts.onClose;dlgOpts=null;o.classList.add('bye');setTimeout(()=>o.remove(),200);if(f)f()}
 function dialog(o){$('#modal-root').innerHTML='';closeMenu();dlgOpts=o;const foot=o.foot||[];
  $('#modal-root').innerHTML='<div class="ov"><div class="dl'+(o.lg?' lg':'')+' '+(o.cls||'')+'" role="dialog" aria-modal="true" aria-label="'+esc(o.title||'')+'">'+
   (o.raw||'<header><h2>'+esc(o.title)+'</h2><button class="ib" data-a="dlg-close" aria-label="Fechar">'+icon('x')+'</button></header><div class="bd">'+o.body+'</div>'+
@@ -54,8 +53,8 @@ const ib=(a,ic,label,extra)=>'<button class="ib" data-a="'+a+'" title="'+esc(lab
 const empty=(ic,t,s,btn)=>'<div class="empty">'+icon(ic)+'<b>'+esc(t)+'</b>'+esc(s||'')+(btn?'<br>'+btn:'')+'</div>';
 
 /* ---------- navegação ---------- */
-const TITLES={inicio:'Início',caixa:'Caixa de entrada',calendario:'Calendário',tarefas:'Planner',noticias:'Notícias',livros:'Livros',financas:'Finanças',cofre:'Cofre',revisoes:'Revisões',sessao:'Revisões',notas:'Páginas',bases:'Bases',quadros:'Quadros',grafo:'Mapa de conexões',temas:'Temas',lixeira:'Lixeira',config:'Configurações'};
-const NICON={inicio:'home',caixa:'inbox',calendario:'cal',tarefas:'task',noticias:'news',livros:'book',financas:'wallet',cofre:'lock',revisoes:'refresh',notas:'page',quadros:'board',grafo:'graph',temas:'tag',lixeira:'trash',config:'gear'};
+const TITLES={inicio:'Início',caixa:'Caixa de entrada',calendario:'Calendário',tarefas:'Planner',noticias:'Notícias',livros:'Livros',filmes:'Filmes e séries',foco:'Foco',financas:'Finanças',cofre:'Cofre',revisoes:'Revisões',sessao:'Revisões',notas:'Páginas',bases:'Bases',quadros:'Quadros',grafo:'Mapa',temas:'Temas',lixeira:'Lixeira',config:'Configurações'};
+const NICON={inicio:'home',caixa:'inbox',calendario:'cal',tarefas:'task',noticias:'news',livros:'book',filmes:'film',foco:'cat',financas:'wallet',cofre:'lock',revisoes:'refresh',notas:'page',quadros:'board',grafo:'graph',temas:'tag',lixeira:'trash',config:'gear'};
 const IDKEY={pagina:'pageId',bases:'baseId',quadro:'boardId',tema:'theme'};
 function hashOf(){const k=IDKEY[UI.view];return '#v='+UI.view+(k&&UI[k]!=null?'&id='+encodeURIComponent(UI[k]):'')}
 function readHash(){const m=location.hash.match(/^#v=([a-z]+)(?:&id=(.*))?$/);if(!m)return false;const v=m[1]==='sessao'?'revisoes':m[1];UI.view=v;if(IDKEY[v])UI[IDKEY[v]]=m[2]?decodeURIComponent(m[2]):null;return true}
@@ -66,7 +65,7 @@ function go(view,id,o){o=o||{};closeMenu();closeDialog();document.body.classList
  render();$('#main').scrollTop=0}
 window.addEventListener('popstate',()=>{if(document.querySelector('.ov:not(.bye)')||!$('#menu').hidden||document.body.classList.contains('side-open')){closeMenu();closeDialog();document.body.classList.remove('side-open');history.pushState(null,'',location.pathname+location.search+hashOf());return}
  depth=Math.max(0,depth-1);flushEditor();if(readHash()){render();toPlace()}});
-function openPage(id){if(/^livro:/.test(id))return Livros.open(String(id).slice(6));const it=itemById(id);if(!it)return toast('Página não encontrada.');if(isDeleted(it))return toast('Esta página está na lixeira.');
+function openPage(id){if(/^livro:/.test(id))return Livros.open(String(id).slice(6));if(/^filme:/.test(id))return Filmes.open(String(id).slice(6));const it=itemById(id);if(!it)return toast('Página não encontrada.');if(isDeleted(it))return toast('Esta página está na lixeira.');
  try{const k='ld-recent:'+(currentOwnerId||'guest'),l=[String(id),...JSON.parse(demoLS.getItem(k)||'[]').filter(x=>x!==String(id))].slice(0,14);demoLS.setItem(k,JSON.stringify(l))}catch(e){}
  go('pagina',id)}
 const NAVKEY=()=>LS_KEY+':nav:'+(currentOwnerId?'user-'+currentOwnerId:'guest');
@@ -118,7 +117,7 @@ function renderSide(){const live=liveItems(),kids=new Map();live.forEach(i=>{if(
  const late=liveTasks().filter(t=>t.status!=='completed'&&t.due&&String(t.due).slice(0,10)<=t0).length;
  put('#sidebar','<div class="row" style="gap:0"><button class="brand sp" data-a="nav" data-v="inicio"><i>Li</i>LiDesigner</button>'+ib('side','panel','Recolher menu')+'</div>'+
   '<button class="si" data-a="search">'+icon('search')+'<span class="trunc">Buscar</span><kbd class="desk">Ctrl K</kbd></button>'+
-  '<div class="sscroll">'+nav('inicio')+nav('caixa',liveInbox().length)+nav('calendario')+nav('tarefas',late)+nav('temas')+nav('noticias')+nav('livros')+nav('financas')+nav('cofre')+nav('revisoes',S.reviews.sets.filter(s=>s.dueDate&&s.dueDate<=t0).length)+
+  '<div class="sscroll">'+nav('inicio')+nav('caixa',liveInbox().length)+nav('calendario')+nav('tarefas',late)+nav('foco')+nav('temas')+nav('noticias')+nav('livros')+nav('filmes')+nav('financas')+nav('cofre')+nav('revisoes',revLive().filter(s=>s.dueDate&&revDue(s)).length)+
   (fav.length?group('fav','Favoritas',fav.map(i=>node(i,0,kids,e0)).join('')):'')+
   group('pag','Páginas',roots.slice(0,150).map(i=>node(i,0,kids,e0)).join('')+'<button class="si" data-a="new-page" style="color:var(--mut)">'+icon('plus')+'<span class="trunc">Nova página</span></button>',ib('nav','search','Ver todas as páginas','data-v="notas"')+ib('new-page','plus','Nova página'))+
   group('bas','Bases',S.bases.map(b=>{const its=live.filter(i=>same(i.baseId,b.id)).sort(byTitle),k='b:'+b.id,o=OPEN.get(k,false);return '<div class="si node'+(cur==='bases'&&same(UI.baseId,b.id)?' on':'')+'" data-a="base" data-id="'+esc(b.id)+'"><button class="tw'+(o?' open':'')+'" data-a="side-flip" data-k="'+esc(k)+'" aria-label="Abrir itens">'+icon('chevR')+'</button><span class="pi">'+(b.icon&&!/^line:data/.test(b.icon)?pageIcon(b.icon):icon('base'))+'</span><span class="trunc">'+esc(b.name)+'</span><span class="na">'+ib('base-menu','dots','Ações','data-id="'+esc(b.id)+'"')+ib('base-new','plus','Novo item','data-id="'+esc(b.id)+'"')+'</span></div>'+(o?its.slice(0,40).map(i=>node(i,1,kids,e0)).join(''):'')}).join(''),ib('base-create','plus','Nova base'))+
@@ -165,15 +164,47 @@ Object.assign(A,{nav:(el,e,d)=>go(d.v),page:(el,e,d)=>openPage(d.id),base:(el,e,
  'new-task':(el,e,d)=>taskForm(null,{due:d.date,listId:d.list,kanban:d.k}),'new-event':(el,e,d)=>eventForm(null,{date:d.date,time:d.time}),capture:()=>capture(),
  'top-menu':el=>openMenu(el,[{t:document.documentElement.dataset.theme==='dark'?'Tema claro':'Tema escuro',icon:document.documentElement.dataset.theme==='dark'?'sun':'moon',run:A.theme},{t:'Conta e sincronização',icon:'cloud',run:account},{t:'Exportar backup',icon:'download',run:exportJson},'-',{t:'Lixeira',icon:'trash',run:()=>go('lixeira')},{t:'Configurações',icon:'gear',run:()=>go('config')}],{right:true})});
 function account(){if(window.CloudAPI&&CloudAPI.openPanel)CloudAPI.openPanel();else toast('A sincronização ainda está carregando.')}
-function createMenu(at,date){openMenu(at,[{t:'Página',icon:'page',run:()=>createPage({date:date||null})},{t:'Página a partir de um modelo',icon:'copy',run:()=>templates(date)},{t:'Tarefa',icon:'task',run:()=>taskForm(null,{due:date})},{t:'Evento',icon:'cal',run:()=>eventForm(null,{date})},{t:'Gasto ou ganho',icon:'wallet',run:()=>Fin.form(null,{date})},{t:'Livro',icon:'book',run:()=>Livros.search()},{t:'Captura rápida',icon:'inbox',run:capture},'-',{t:'Base',icon:'base',run:()=>A['base-create']()},{t:'Quadro',icon:'board',run:()=>A['board-new']()}],{right:true})}
+function createMenu(at,date){openMenu(at,[{t:'Página',icon:'page',run:()=>createPage({date:date||null})},{t:'Página a partir de um modelo',icon:'copy',run:()=>templates(date)},{t:'Tarefa',icon:'task',run:()=>taskForm(null,{due:date})},{t:'Evento',icon:'cal',run:()=>eventForm(null,{date})},{t:'Gasto ou ganho',icon:'wallet',run:()=>Fin.form(null,{date})},{t:'Livro',icon:'book',run:()=>Livros.search()},{t:'Filme ou série',icon:'film',run:()=>Filmes.search()},{t:'Captura rápida',icon:'inbox',run:capture},'-',{t:'Base',icon:'base',run:()=>A['base-create']()},{t:'Quadro',icon:'board',run:()=>A['board-new']()}],{right:true})}
 function createPage(p){const tpl=TEMPLATES.find(t=>t.id===S.settings.defaultTemplate);const it=newItem(Object.assign({blocks:[{id:uid(),type:'text',text:''}]},tpl&&!p.parentId?fromTpl(tpl):{},p));openPage(it.id);setTimeout(()=>{const t=$('#title');if(t)t.focus()},60);return it}
 const fromTpl=t=>({title:t.title(),icon:t.icon,blocks:t.blocks.map(b=>({id:uid(),type:b[0],text:b[1]}))});
 function templates(date){dialog({title:'Modelos',body:TEMPLATES.map(t=>'<button class="lr" data-a="tpl" data-id="'+t.id+'" data-date="'+(date||'')+'"><span class="pi">'+pageIcon(t.icon)+'</span><span class="t">'+esc(t.name)+'</span></button>').join('')})}
 A.tpl=(el,e,d)=>{const it=newItem(Object.assign(fromTpl(TEMPLATES.find(t=>t.id===d.id)),{date:d.date||null}));openPage(it.id)};
 function trashIt(coll,x,label){const at=NOW(),before=x.updatedAt;x.deletedAt=at;x.updatedAt=at;save();const here=coll==='item'&&UI.view==='pagina'&&same(UI.pageId,x.id)||coll==='board'&&UI.view==='quadro';
  if(here)go(coll==='board'?'quadros':x.parentId&&itemById(x.parentId)?'pagina':'inicio',x.parentId||undefined,{replace:true});else render();
- toast(label+' na lixeira',()=>{const y={item:itemById,task:taskById,event:eventById,board:boardById,inbox:id=>S.inbox.find(i=>same(i.id,id)),book:id=>S.books.find(i=>same(i.id,id))}[coll](x.id);if(y)restore(coll,y);render()})}
-function restore(coll,x){x.deletedAt=null;touch(x);if((coll==='task'||coll==='event')&&x._googleDeleteConfirmedAt){delete x.googleId;delete x._googleHash;delete x._googleDeleteConfirmedAt;x.source='local';markLocalCreate(x)}save()}
+ toast(label+' na lixeira',()=>{const y={item:itemById,task:taskById,event:eventById,board:boardById,inbox:id=>S.inbox.find(i=>same(i.id,id)),book:id=>S.books.find(i=>same(i.id,id)),show:id=>S.shows.find(i=>same(i.id,id))}[coll](x.id);if(y)restore(coll,y);render()})}
+/* ---------- apagar evento ou tarefa: vai para o Google também; se repete, pergunta ---------- */
+/* o que aparece como um compromisso só (cópia importada, duplicata igual) sai junto, senão a cópia ressurgia */
+const twins=x=>liveEvents().filter(e=>e.id!==x.id&&dedupeEventsForDisplay([x,e]).length===1);
+const noWrite=x=>(S.calendars.find(c=>same(c.id,x.calendarId))||{}).writable===false;
+const later=f=>setTimeout(f,180);
+function trashRows(coll,l,msg){const at=NOW();l.forEach(x=>{x.deletedAt=at;x.updatedAt=at});save();gsync();render();const ids=l.map(x=>x.id);
+ toast(msg,()=>{ids.forEach(i=>{const y=coll==='task'?taskById(i):eventById(i);if(y)restore(coll,y)});gsync();render()})}
+function askDel(title,text,one,all,go1,go2){const w=$('#toast');if(w)w.classList.remove('show');dialog({title,body:'<p class="mut" style="margin-bottom:14px">'+text+'</p><div class="dlo"><button type="button" class="btn" data-v="1">'+one+'</button><button type="button" class="btn dan" data-v="2">'+all+'</button></div>',foot:[{t:'Cancelar'}],onOpen:o=>o.querySelectorAll('.dlo [data-v]').forEach(b=>b.onclick=()=>{closeDialog();later(b.dataset.v==='1'?go1:go2)})})}
+/* repetição pelo intervalo entre as datas: serve para recriar uma série tirada da lixeira */
+function guessRec(l){const d=[...new Set(l.map(e=>String(e.startAt).slice(0,10)))].sort(),g=d.slice(1).map((x,i)=>dayDiff(parseDate(d[i]+'T00:00'),parseDate(x+'T00:00')));if(!g.length)return null;if(g.every(x=>x===1))return 'daily';if(g.every(x=>x%7===0)&&g.includes(7))return 'weekly';if(d.every(x=>x.slice(8)===d[0].slice(8))&&g.some(x=>x<32))return 'monthly';return null}
+function delSeries(R){const at=NOW(),l=liveEvents().filter(e=>e.recurringEventId===R).sort((a,b)=>String(a.startAt).localeCompare(String(b.startAt)));if(!l.length)return;
+ const f=l.find(e=>String(e.startAt).slice(0,10)>=todayStr())||l[l.length-1],m=Object.assign(JSON.parse(JSON.stringify(f)),{id:'serie-'+R,googleId:R,recurringEventId:null,recurrence:guessRec(l),deletedAt:at,updatedAt:at,_series:l.length});
+ ['_googleHash','_googleDeleteConfirmedAt','_clientMutationId','_origin','_googleSentAt'].forEach(k=>delete m[k]);
+ /* um pedido só ao Google apaga a série; as repetições daqui já saem como resolvidas */
+ l.forEach(e=>{twins(e).filter(t=>!t.googleId).forEach(t=>{t.deletedAt=at;t.updatedAt=at;t._hide=1});Object.assign(e,{deletedAt:at,updatedAt:at,_hide:1,_googleDeleteConfirmedAt:Date.now(),_googleUpload:'deleted'})});
+ S.events=S.events.filter(e=>e.id!==m.id);S.events.push(m);save();gsync();render();toast('Todas as repetições foram apagadas')}
+function delEvent(x,k){if(!x)return;const day=String(k||'').split('|').pop(),rec=typeof x.recurrence==='string'?x.recurrence:(x.recurrence&&x.recurrence.freq)||'';
+ if(noWrite(x))return later(()=>ask('Agenda só para leitura','O Google não deixa apagar eventos da agenda “'+((S.calendars.find(c=>same(c.id,x.calendarId))||{}).name||'')+'”. Posso só tirar este do LiDesigner.','Tirar daqui',()=>{const e=eventById(x.id),at=NOW();if(!e)return;[e,...twins(e)].forEach(y=>Object.assign(y,{deletedAt:at,updatedAt:at},y.googleId&&noWrite(y)?{_googleDeleteConfirmedAt:Date.now(),_googleUpload:'deleted'}:{}));save();gsync();render()}));
+ const one=()=>{const e=eventById(x.id);if(e)trashRows('event',[e,...twins(e)],'Evento apagado')};
+ if(x.recurringEventId)return later(()=>askDel('Este evento se repete','Quer apagar só o de '+esc(fmtDate(String(x.startAt).slice(0,10)))+' ou todos? A escolha vale no Google Agenda também.','Só este','Todos, inclusive os que já passaram',one,()=>delSeries(x.recurringEventId)));
+ if(rec&&rec!=='none')return later(()=>{if(x.googleId||x._googleUpload==='pending'||x._googleUpload==='sending')return ask('Este evento se repete','Ele ainda está indo para o Google. Dá para apagar todas as repetições agora, ou esperar um minuto para apagar só uma.','Apagar todas',one);
+  if(!/^\d{4}-/.test(day))return ask('Este evento se repete','Apagar todas as repetições? Para apagar só uma, abra pelo calendário, no dia dela.','Apagar todas',one);
+  askDel('Este evento se repete','Quer apagar só o de '+esc(fmtDate(day))+' ou todos?','Só este','Todos, inclusive os que já passaram',()=>{const e=eventById(x.id);if(!e)return;e.exdates=[...new Set([...(e.exdates||[]),day])];touch(e);evMark(e.id+'|'+day,'concluido');render();toast('Evento apagado',()=>{const y=eventById(x.id);y.exdates=(y.exdates||[]).filter(d=>d!==day);touch(y);evMark(y.id+'|'+day,'');render()})},one)});
+ one()}
+/* o Google Tarefas não conta para outros apps quais se repetem: vale o mesmo nome, na mesma lista, em outra data */
+function delTask(x){if(!x)return;const n=normTxt(x.title).trim(),l=x.due&&n?liveTasks().filter(t=>t.id!==x.id&&t.due&&t.status!=='completed'&&same(t.listId,x.listId)&&!t.parentId===!x.parentId&&normTxt(t.title).trim()===n&&String(t.due).slice(0,10)!==String(x.due).slice(0,10)):[];
+ const one=()=>{const t=taskById(x.id);if(t)trashRows('task',[t],'Tarefa apagada')};
+ if(!l.length)return one();later(()=>askDel('Esta tarefa se repete','Achei mais '+l.length+(l.length>1?' tarefas abertas':' tarefa aberta')+' com o nome “'+esc(x.title)+'”, em '+(l.length>1?'outras datas':'outra data')+'. O que quer apagar?','Só esta','Todas ('+(l.length+1)+')',one,()=>trashRows('task',[x.id,...l.map(t=>t.id)].map(taskById).filter(Boolean),(l.length+1)+' tarefas apagadas')))}
+function restoreSeries(x){const R=x.googleId,l=S.events.filter(e=>e.recurringEventId===R&&e.deletedAt&&e._hide);
+ if(!x._googleDeleteConfirmedAt){l.forEach(e=>{e.deletedAt=null;delete e._hide;delete e._googleDeleteConfirmedAt;e._googleUpload='uploaded';touch(e)});x._googleDeleteConfirmedAt=Date.now();x._hide=1;save();gsync();return}
+ const n=Object.assign(JSON.parse(JSON.stringify(x)),{id:uid(),deletedAt:null,source:'local',createdAt:NOW()});['googleId','_googleHash','_googleDeleteConfirmedAt','_googleUpload','_series','googleRecurrence','_googleUpdatedAt','_clientMutationId'].forEach(k=>delete n[k]);touch(n);S.events.push(markLocalCreate(n));x._hide=1;save();gsync();
+ toast(n.recurrence?'Série recriada a partir de '+fmtDate(String(n.startAt).slice(0,10)):'Voltou só um evento: abra e escolha a repetição de novo')}
+function restore(coll,x){if(x._series)return restoreSeries(x);x.deletedAt=null;touch(x);if((coll==='task'||coll==='event')&&x._googleDeleteConfirmedAt){delete x.googleId;delete x._googleHash;delete x._googleDeleteConfirmedAt;x.source='local';markLocalCreate(x)}save()}
 function gsync(){if(window.GoogleAPI)try{GoogleAPI.syncNow({fromSave:true}).catch(()=>{})}catch(e){}}
 function capture(){dialog({title:'Captura rápida',body:'<textarea id="cap" autofocus placeholder="Escreva e organize depois. Use @tema se quiser." style="min-height:120px"></textarea>',foot:[{t:'Cancelar'},{t:'Guardar',cls:'pri',run:()=>addCapture($('#cap').value)}]})}
 function addCapture(text){text=String(text||'').trim();if(!text)return false;S.inbox.push({id:uid(),text,tags:extractTags(text),createdAt:NOW(),updatedAt:NOW(),deletedAt:null});save();render();toast('Guardado na caixa de entrada')}
@@ -187,6 +218,7 @@ function searchAll(q){const n=normTxt(q),out=[];const add=(score,o)=>out.push(Ob
  liveTasks().forEach(t=>{const r=rank(t.title);if(r<9)add(r+.2+(t.status==='completed'?3:0),{t:t.title||'Tarefa',icon:'task',sub:'Tarefa'+(t.due?' · '+fmtDate(t.due):''),run:()=>taskForm(t)})});
  liveEvents().forEach(t=>{const r=rank(t.title);if(r<9)add(r+.3,{t:t.title||'Evento',icon:'cal',sub:'Evento · '+fmtDate(t.startAt),run:()=>eventForm(t)})});
  Livros.all().forEach(b=>{const r=Math.min(rank(b.title),rank((b.authors||[]).join(' '))+.5);if(r<9)add(r+.2,{t:b.title,icon:'book',sub:'Livro · '+(b.authors||[]).join(', '),run:()=>Livros.open(b.id)})});
+ Filmes.all().forEach(b=>{const r=Math.min(rank(b.title),rank(b.orig||'')+.3);if(r<9)add(r+.2,{t:b.title,icon:b.kind==='serie'?'tv':'film',sub:(b.kind==='serie'?'Série':'Filme')+(b.year?' · '+b.year:''),run:()=>Filmes.open(b.id)})});
  return out.sort((a,b)=>a.score-b.score)}
 function palette(){const cmds=[...Object.keys(TITLES).filter(v=>v!=='sessao'&&v!=='bases').map(v=>({t:TITLES[v],icon:NICON[v],k:'Ir para',run:()=>go(v)})),{t:'Nova página',icon:'plus',k:'Criar',run:()=>createPage({})},{t:'Nova tarefa',icon:'plus',k:'Criar',run:()=>taskForm()},{t:'Novo evento',icon:'plus',k:'Criar',run:()=>eventForm()},{t:'Novo gasto ou ganho',icon:'plus',k:'Criar',run:()=>Fin.form()},{t:'Alternar tema claro e escuro',icon:'moon',run:A.theme}];
  dialog({cls:'pal',raw:'<div class="in">'+icon('search')+'<input id="pq" autofocus placeholder="Buscar em tudo…" autocomplete="off"><button class="btn ghost sm" data-a="dlg-close">Fechar</button></div><div class="rs"></div>',onOpen:ov=>{const inp=ov.querySelector('#pq'),rs=ov.querySelector('.rs');let list=[],i=0;
@@ -220,3 +252,5 @@ function exportJson(){download(JSON.stringify(Object.assign({},S,{exportedAt:NOW
 function importJson(file){file.text().then(txt=>{const d=JSON.parse(txt);if(!d||!Array.isArray(d.items))throw 0;const fin=d.finance;delete d.finance;
   ['tasks','events'].forEach(k=>(d[k]||[]).forEach(x=>{if(!x.googleId){x._origin='import';x._googleUpload='blocked-import';delete x._clientMutationId}}));
   ask('Importar backup','O conteúdo atual será trocado pelo do arquivo. Uma cópia do que existe hoje fica guardada em Configurações.','Importar',()=>{Backups.daily('antes-de-importar-'+Date.now()).then(()=>{S=normalize(d);S._importedAt=Date.now();S._googleSyncPausedUntil=Date.now()+30000;saveNow('import');if(fin&&window.Fin)Fin.merge(fin);go('inicio');render();toast('Backup importado')})})}).catch(()=>toast('Não consegui ler esse arquivo.'))}
+/* repetições de séries já apagadas no Google: saem do arquivo depois de 2 dias */
+setTimeout(function sweepHidden(){try{if(typeof ready!=='undefined'&&!ready)return setTimeout(sweepHidden,30000);const lim=Date.now()-2*864e5,open=new Set(S.events.filter(e=>e._series&&e.deletedAt&&!e._googleDeleteConfirmedAt).map(e=>e.googleId)),n=S.events.length;S.events=S.events.filter(e=>!(e._hide&&e.deletedAt&&+e._googleDeleteConfirmedAt<lim&&!open.has(e.recurringEventId)));if(S.events.length!==n)save()}catch(e){}},25000);
